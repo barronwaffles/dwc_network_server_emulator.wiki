@@ -22,7 +22,7 @@
 * **23503**: Game server offline but reachable outside of game (i.e web server is up)
 * **23913**: User ID creation denied
 * **23914**: Console is banned
-* **23915**: MAC changer detected on ban console
+* **23915**: MAC changer detected on banned console
 * **23916**: reserved for future use
 * **23917**: Access denied
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
