@@ -19,7 +19,7 @@ Status: Online
 
 Server Name: BeanJr-Fi
 
-DNS: 99.238.211.192 (will update if IP changes as it often does)
+DNS: 99.238.219.13 (will update if IP changes as it often does)
 
 Rules: Yes
 
