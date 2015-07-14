@@ -77,7 +77,7 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Battalion Wars 2 (U) | Working | | 
 | The Conduit (E) | Working | Tested locally |
 | Dragon Ball Z: Budokai Tenkaichi 3 (E) | Working | Very dependent on low latency between players |
-| Eldar Saga (E) | Working | Tested locally, game seems to require a low latency between players (14/07/15) |
+| Eldar Saga (E) | Working | Tested locally, seems to require low latency between players (14/07/15) |
 | Endless Ocean (U) | Working | Needs to be tested again |
 | Endless Ocean 2: Adventures of the Deep (U) | Working | |
 | Mario Kart Wii (E) | Working | |
