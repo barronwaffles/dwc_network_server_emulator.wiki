@@ -28,7 +28,7 @@ Working is defined as matchmaking and friend games being playable.
 | Dragon Quest Monsters Joker 2 (U) | Working | Wifi Battles only, not the World Monster Championship. |
 | Dramatic Dungeon - Sakura Taisen - Kimi Aru ga Tame (J) | Working | |
 | Elebits: The Adventures of Kai and Zero (U) | Working | |
-| Final Fantasy Crystal Chronicles: Echoes of Time (U/E) | Working | WFCReplay 0.5 fails to generate working patch (19/05/2015) | | 
+| Final Fantasy Crystal Chronicles: Echoes of Time (U/E) | Working | | 
 | Final Fantasy Fables: Chocobo Tales (U, E) | Working | |
 | Fire Emblem: Shadow Dragon (U) | Working | |
 | Fossil Fighters : Champions (U) | Working | Team Battles fail |
