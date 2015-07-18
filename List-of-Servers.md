@@ -23,10 +23,12 @@ DNS: 99.238.219.13 (will update if IP changes as it often does)
 
 Rules: Yes
 
+Registration required! please go to http://beanjr.hopto.org/register now
+
 Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you 
 hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
 
-Status: Online
+Status: Offline - Will be brought online in the next few hours
 
 --------------------------------------------------------------------------------------------------------------
 
