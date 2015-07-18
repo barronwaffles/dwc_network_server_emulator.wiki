@@ -25,7 +25,7 @@
 * **23915**: MAC changer detected on banned console
 * **23916**: reserved for future use
 * **23917**: Access denied
-* **23921**: Unknown Console - please register at http://beanjr.hopto.org/register (this has not been implemented on the main server yet)
+* **23921**: Unknown Console - please register at http://beanjr.hopto.org/register
 * **23988**: Console registration pending approval
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
 * **52100-52103**: Your DS can't contact the server. It could be a problem with your internet or the server could be temporarily offline.
