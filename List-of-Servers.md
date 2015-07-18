@@ -25,10 +25,12 @@ Rules: Yes
 
 Registration required! please go to http://beanjr.hopto.org/register now
 
+If the above link doesn't work go to http://beanjr.hopto.org:9998/register instead
+
 Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you 
 hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
 
-Status: Offline - Will be brought online in the next few hours
+Status: Online
 
 --------------------------------------------------------------------------------------------------------------
 
