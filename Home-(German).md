@@ -7,7 +7,7 @@ Stelle sicher dein WFC-Profil gelöscht zu haben, bevor du dich mit dem Server v
 ### Fehlerbehebung
 Falls du Probleme beim Herstellen der Verbindung mit dem Server haben solltest, sieh dir die [[Troubleshooting]]-Seite an, um Hilfe zu erhalten.
 
-### Konfiguartion für Nintendo DS/DSi/3DS/2DS
+### Konfiguration für Nintendo DS/DSi/3DS/2DS
 1. Stelle sicher den richtigen Action Replay DS(i) Code zu verwenden (siehe unten) oder patche deine ROM vorher mit dem WfcPatcher (siehe unten).
 2. Gehe nun in das Nintendo Wi-Fi Connection Setup. Benutze nicht die Systemeinstellungen, sondern starte ein onlinefähiges Spiel.
 3. Wähle "Optionen".  
