@@ -23,9 +23,13 @@ DNS: 99.238.219.13 (will update if IP changes as it often does)
 
 Rules: Yes
 
-Registration required! please go to http://register.beanjrfi.ml
+Registration required! please go to http://beanjr.hopto.org:9998/register
 
 PokeAcer has used the wiimmfi patcher to create a BeanJrFi patcher for Wii games - DL at http://www.beanjrfi.ml/patcher/BeanJrFi-Patcher.zip
+
+BeanJr on the other hand has created a Riivolution pack for Mario Kart Wii which can be found at
+
+http://www.beanjrfi.ml/patcher/beanjrfi-riiv-mkw.zip/
 
 Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you 
 hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
