@@ -144,7 +144,7 @@ you shouldn't get any errors
 
 Congratulations, you've now successfully set up your custom domain name for your DNS server. Some things to note/remind yourself about is that your domain name (not DNS) must be re-newed every year (12 months)
 
-You should also give your DNS 3-5 minutes to populate on every server around the world before doing any real tests.
+You should also give your DNS 3-5 minutes to propogate on every server around the world before doing any real tests.
 
 
 I hope this guide helped you out. If you have any questions, you know where to find us on IRC!
