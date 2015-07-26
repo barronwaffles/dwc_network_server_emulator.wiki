@@ -17,11 +17,8 @@ Depending on the domain name you search for, you might have more free TLD option
 
 The renewal/expiration should be set as high as you can go (12 months) so remember to re-new your domain name every 12 months.
 
-When you are asked about what you want to do with your domain, simply tell it to use your own DNS server and put in
-    NS1.CLOUDNS.NET
-
-and
-
+When you are asked about what you want to do with your domain, simply tell it to use your own DNS server and put in the following
+    NS11.CLOUDNS.NET
     NS12.CLOUDNS.NET
 
 When asked to enter an IP address, simply leave it blank for both.
