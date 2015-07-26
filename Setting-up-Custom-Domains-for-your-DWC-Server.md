@@ -43,5 +43,108 @@ When asked to enter an IP address, simply leave it blank for both.
 Now that you've registered your domain name, and set your name servers to cloudns.net, it's time to actually go over to the website and make an account. The great thing about ClouDNS is, IT'S FREE!
 
 
-# Setting up the DNS records
+# Setting up the DNS
 
+I assume you've already made a free account over at http://www.cloudns.net so I won't bore you with the sign-up procedure.
+
+
+What I will do is tell you how to add what's called "CNAME" records to your domain. As a free user, you are limited to up to 3 domain zones (but each zone can have an unlimited number of records)
+
+
+When creating the zone, make sure it's a master zone, and that it points to your newly created domain name (in our case "altwfc.tk")
+
+Make sure that all the name server are checked above and click create
+
+## Setting up the records
+
+Once you've created the DNS zone it's time to set up the records. The record type we'll be working with is a CNAME record.
+
+Add the following CNAME records to your zone. In each of them enter your domain name/IP address (you should probably set up DDNS name for your server if you're doing this from home like I am)
+
+
+    *.gs
+
+
+
+    contest
+
+
+
+    dls1
+
+
+
+    nas
+
+
+
+    naswii
+
+
+
+    www
+
+
+
+Once you've set your DNS records it's time to move onto the next step
+
+
+
+
+# Apache
+
+
+In this next section we'll be looking at Apache virtual hosts, specifically reverse proxying.
+
+
+## Setting it all up
+
+
+
+This next part is really easy and simple to do, just copy the apache virtual host files from this repository into 
+
+
+    /etc/apache2/sites-available/
+
+
+And then make a copy of those files within that folder and replace "nintendowifi.net" with your domain. In this example our domain name is "altwfc.tk"
+
+
+
+What you need to do is go into each of the nintendowifi.net files you've copied and search and replace "nintendowifi.net" with "altwfc.tk" to make it quicker instead of manually typing it in each time.
+
+
+The enter
+
+
+    sudo a2ensite *
+
+
+to enable your newly created virtual hosts
+
+
+then enter
+
+
+    sudo apachectl graceful
+
+to make sure that everything checked out fine with your config
+
+then enter
+
+
+    sudo service apache2 restart
+
+you shouldn't get any errors
+
+
+
+# DONE!
+
+
+Congratulations, you've now successfully set up your custom domain name for your DNS server. Some things to note/remind yourself about is that your domain name (not DNS) must be re-newed every year (12 months)
+
+You should also give your DNS 3-5 minutes to populate on every server around the world before doing any real tests.
+
+
+I hope this guide helped you out. If you have any questions, you know where to find us on IRC!
