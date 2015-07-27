@@ -33,7 +33,7 @@ Wenn du Action Replay Cheats nicht benutzen kannst oder willst, ist es möglich 
 3. Verwende die ROM-Datei, welche nun (AltWfc) am Ende des Dateinamens trägt.
 
 ### Konfiguration für Nintendo Wii/Wii U
-**NOTIZ:** Du musst eine homebrew-kompatible Wii/Wii U haben, um den Test-Server zu verwebden, d. h. der Homebrew-Kanal muss installiert sein (beachte, dass dabei die Garantie erlischt). Du musst ebenso jegliche Daten, die du in dem jeweiligen Spiel hast, löschen. Andere Wege könnten in Zukunft möglich sein, mache deshalb wenn möglich ein komplettes Backup deiner gespeicherten Daten, bevor du sie löschst. 
+**NOTIZ:** Du musst eine homebrew-kompatible Wii/Wii U haben, um den Test-Server zu verwenden, d. h. der Homebrew-Kanal muss installiert sein (beachte, dass dabei die Garantie erlischt). Du musst ebenso jegliche Daten, die du in dem jeweiligen Spiel hast, löschen. Andere Wege könnten in Zukunft möglich sein, mache deshalb wenn möglich ein komplettes Backup deiner gespeicherten Daten, bevor du sie löschst. 
 
 1. Gehe auf die Wii/Wii U Interneteinstellungen und wähle die Verbindung, die du benutzt.
 2. Setze "DNS automatisch beziehen" to "Nein".  
