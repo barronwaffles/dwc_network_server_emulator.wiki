@@ -33,7 +33,7 @@ Jeśli nie chcesz lub nie możesz używać kodów Action Replay , możesz spatch
 3. Użyj tego romu któremu w nazwie na końcu pisze (AltWfc).
 
 ### Konfiguracja Nintendo Wii/Wii U  
-**WAŻNE:** Twoja konsola musi mieć możliwość uruchomienia Homebrew.Aby użyywać tego serwera na Wii/Wii U the Homebrew Channel musi być zainstalowany (jednakże instalacja tego unieważnia gwarancję). Musisz także wykasować poprzednie zapisy gier. Jeżeli to możliwe wykonaj kopię zapisu przed jego usunięciem.
+**WAŻNE:** Twoja konsola musi mieć możliwość uruchomienia Homebrew.Aby używać tego serwera na Wii/Wii U the Homebrew Channel musi być zainstalowany (jednakże instalacja tego unieważnia gwarancję). Musisz także wykasować poprzednie zapisy gier. Jeżeli to możliwe wykonaj kopię zapisu przed jego usunięciem.
 
 1. Na Wii/Wii U wejdź w Internet Settings i wybierz połączenie z jakiego korzystarz.  
 2. Ustaw "Auto-obtain DNS" na "No".  
