@@ -23,7 +23,7 @@ DNS: 99.238.219.13 (will update if IP changes as it often does)
 
 Rules: Yes
 
-Registration required! please go to http://beanjr.hopto.org:9998/register
+Registration required! please go to http://beanjr.hopto.org/register
 
 PokeAcer has used the wiimmfi patcher to create a BeanJrFi patcher for Wii games - DL at http://www.beanjrfi.ml/patcher/BeanJrFi-Patcher.zip
 
