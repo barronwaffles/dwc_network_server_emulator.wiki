@@ -1,4 +1,4 @@
-**Wybór języka:**  [[english|Home]][[中文|Home (中文)]], [[Русский|Home (Русский)]], [[German| Home (German)]]
+**Wybór języka:**  [[English|Home]],[[中文|Home (中文)]], [[Русский|Home (Русский)]], [[German| Home (German)]]
   
 Publiczny serwer testowy jest dostępny na **104.131.93.87**. Ten serwer jest bardzo często modernizowany, więc może się zdarzyć że będzie niedostępny.  
 
