@@ -2,7 +2,7 @@
   
 Publiczny serwer testowy jest dostępny na **104.131.93.87**. Ten serwer jest bardzo często modernizowany, więc może się zdarzyć że będzie niedostępny.  
 
-Upewnij się że usunąłeś poprzednią konfigurację Wfc lub zapis gry przed połączenie z serwerem ,w przeciwnym razie wyskoczy błąd.
+Upewnij się że usunąłeś poprzednią konfigurację Wfc lub zapis gry przed połączeniem z serwerem ,w przeciwnym razie wyskoczy błąd.
 Dla Nintendo Ds Action Replay DS(i), flashcard lub emulator jest wymagany. Dla Wii/Wii U, musisz mieć homebrew channel.
 
 ### Rozwiązywanie problemów
