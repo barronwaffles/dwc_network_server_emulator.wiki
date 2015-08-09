@@ -1,4 +1,4 @@
-**Andere Sprachen:**  [[English| Home]], [[中文|Home (中文)]], [[Русский|Home (Русский)]]
+**Andere Sprachen:**  [[English| Home]], [[中文|Home (中文)]], [[Русский|Home (Русский)]], [[Polish|Home (Polish)]]
   
 Der öffentliche Test-Server ist unter der folgenen IP zu erreichen: **104.131.93.87**. Dieser Server wird aktiv weiterentwickelt, er könnte also gelegentlich offline sein oder neugestartet werden.
 
