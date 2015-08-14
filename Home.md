@@ -20,7 +20,7 @@ If you have any issues connecting to the server and get an error code, take a lo
 #### Action Replay DS(i)  
 Action Replay DS(i) codes are the most reliable method to bypass server verification. These will also allow retail cards to connect to the new server. You will need an Action Replay DS(i), flashcard or emulator to use these. For now, you will also need the ROM of the game you want to use. Almost every game, if not all, should be compatible at this point.  
 
-1. Download Prof. 9's WfcReplay v0.5 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
+1. Download Prof. 9's WfcReplay v0.6 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
 2. Drag and drop the ROM file onto WfcReplay.exe.
 3. Use the code from the text file that was created in the same folder as the ROM.
 
