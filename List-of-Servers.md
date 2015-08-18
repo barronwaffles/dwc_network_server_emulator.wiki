@@ -32,7 +32,9 @@ http://www.beanjrfi.ml/patcher/beanjrfi-riiv-mkw.zip/
 Rules/Notes: No FTW hacking/trolling/code abusing. If I am getting reports from several players of you 
 hacking you will be kicked and banned from the server. These bans are difficult to bypass. If you are caught circumventing bans, you will be banned again.
 
-Status: Unstable - host crashes periodically and requires manual reboot. A fix is getting worked on as soon as possible.
+Status: Online
+
+NOTE: Server was recently moved to new host due to unreliable server from the previous host.
 
 --------------------------------------------------------------------------------------------------------------
 
