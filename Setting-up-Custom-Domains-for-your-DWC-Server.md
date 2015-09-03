@@ -66,7 +66,7 @@ Add the following CNAME records to your zone. In each of them enter your domain 
 
 
 
-    contest
+    conntest
 
 
 
