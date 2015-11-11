@@ -53,6 +53,7 @@ Working is defined as matchmaking and friend games being playable.
 | Puyo Puyo!! 20th Anniversary (J) | Working | |
 | Puzzle Bobble Galaxy (E) | Working | |
 | Ragnarok DS (U) | Working | |
+| River King: Mystic Valley (U) | Working | |
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
 | Sonic & Sega All-Stars Racing (U) | Working | |
 | Sonic Colours (E) | Working | |
