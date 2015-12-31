@@ -20,11 +20,9 @@ Status: Online
 Server Name: BeanJrFi
 
 
-Status: Discontinued
+Status: ONLINE
 
-We apploligize to anyone who has been relying on this server, but resources are limited and activity was very small. We thought it's best to just have 2 servers: Wiimmfi and ALTWFC.
-
-
+DNS : 104.131.117.62
 --------------------------------------------------------------------------------------------------------------
 
 -----more servers coming soon-----
