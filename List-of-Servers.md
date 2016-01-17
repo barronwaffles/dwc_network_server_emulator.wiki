@@ -19,10 +19,12 @@ Status: Online
 
 Server Name: BeanJrFi
 
+DNS: 45.55.80.156
 
-Status: ONLINE
+Rules?: yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 
-DNS : 45.55.80.156
+Status: Online
+
 --------------------------------------------------------------------------------------------------------------
 
 Server Name: ALTWFC (clone)
