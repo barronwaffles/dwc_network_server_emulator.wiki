@@ -42,7 +42,7 @@ Status: ONLINE
 
 Rules?: yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 
-DNS : no. without dns use the following command wit cp . --DEST ../dwc-images/ --update --psel=data --http --domain=wiiflip.cf -vv to convert your  ISO to access the server.
+DNS : no. without dns, use the following command wit cp . --DEST ../dwc-images/ --update --psel=data --http --domain=wiiflip.cf -vv to convert your  ISO to access the server.
 
 
 --------------------------------------------------------------------------------------------------------------
