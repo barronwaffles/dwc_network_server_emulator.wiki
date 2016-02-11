@@ -15,7 +15,7 @@ Rules?: no
 
 Status: Online
 
-Note: many are reporting this server as non-functional starting in early February 2016. "There's an #altwfc outage atm. Not much I can do at my end." - http://pkmnclassic.net/
+Note: many are reporting this server as non-functional starting in early February 2016. "There's an #altwfc outage atm. Not much I can do at my end." - http://pkmnclassic.net/. The problem appears to be due to a leak and manual intervention is required to restart the server.
 
 --------------------------------------------------------------------------------------------------------------
 
