@@ -15,6 +15,8 @@ Rules?: no
 
 Status: Online
 
+Note: many are reporting this server as non-functional starting in early February 2016. "There's an #altwfc outage atm. Not much I can do at my end." - http://pkmnclassic.net/
+
 --------------------------------------------------------------------------------------------------------------
 
 Server Name: BeanJrFi
