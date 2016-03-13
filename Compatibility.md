@@ -76,6 +76,7 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Game | Status | Notes |
 | ------- | :----: | ----- |
 | Battalion Wars 2 (U) | Working | | 
+| Bleach Versus Crusade (J) | Working | |
 | The Conduit (E) | Working | Tested locally |
 | Dragon Ball Z: Budokai Tenkaichi 3 (E) | Working | Very dependent on low latency between players |
 | Eldar Saga (E) | Working | Seems to require low latency between players |
@@ -83,6 +84,7 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Endless Ocean 2: Adventures of the Deep (U) | Working | |
 | Mario Kart Wii (E) | Working | |
 | Mario Strikers Charged (U) | Not Working | Fails at "getting statistics" with 98020. |
+| Naruto Shippūden: Gekitō Ninja Taisen! Special (J) | Partially Working |  Fails at "getting statistics" concluding Ranked Battles with 90040. (Still records BP Gained/Lost from Ranked Battles) |
 | Raving Rabbids: Travel in Time (U) | Not Working | Fails to connect with 24101. |
 | Samurai Warriors 3 (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working | |
