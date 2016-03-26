@@ -82,9 +82,10 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Eldar Saga (E) | Working | Seems to require low latency between players |
 | Endless Ocean (U) | Working | Needs to be tested again |
 | Endless Ocean 2: Adventures of the Deep (U) | Working | |
+| The Last Story (U) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Very dependent on low latency between players. Random Matchmaking is currently inconclusive as a full team of 6 Players is required. Friend Matchmaking fully works. Deathmatches are subject to De-Syncs at their conclusion (via Dolphin, need confirmation on actual Wii Consoles), however all gained rewards are consistent amongst all players.|
 | Mario Kart Wii (E) | Working | |
 | Mario Strikers Charged (U) | Not Working | Fails at "getting statistics" with 98020. |
-| Naruto Shippūden: Gekitō Ninja Taisen! Special (J) | Partially Working |  Fails at "getting statistics" concluding Ranked Battles with 90040. (Still records BP Gained/Lost from Ranked Battles) Fails to display Wi-Fi Rankings. |
+| Naruto Shippūden: Gekitō Ninja Taisen! Special (J) | Partially Working |  Fails at "getting statistics" concluding Ranked Battles with 90040. (Still records BP Gained/Lost from Ranked Battles) Fails to display Wi-Fi Rankings with 90040. |
 | Raving Rabbids: Travel in Time (U) | Not Working | Fails to connect with 24101. |
 | Samurai Warriors 3 (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working | |
