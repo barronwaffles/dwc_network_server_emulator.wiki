@@ -1,12 +1,12 @@
 **Wybór języka:**  [[English|Home]],[[中文|Home (中文)]], [[Русский |Home (Русский)]], [[Deutsch| Home (German)]]
   
-Publiczny serwer testowy jest dostępny na **104.131.93.87**. Ten serwer jest bardzo często modernizowany, więc może się zdarzyć że będzie niedostępny.  
+Publiczny serwer testowy jest dostępny na **104.131.93.87**. Ten serwer jest bardzo często modernizowany, więc może się zdarzyć, że będzie niedostępny.  
 
-Upewnij się że usunąłeś poprzednią konfigurację Wfc lub zapis gry przed połączeniem z serwerem ,w przeciwnym razie wyskoczy błąd.
+Upewnij się że usunąłeś poprzednią konfigurację Wfc lub zapis gry przed połączeniem z serwerem, w przeciwnym razie wyskoczy błąd.
 Dla Nintendo Ds Action Replay DS(i), flashcard lub emulator jest wymagany. Dla Wii/Wii U, musisz mieć homebrew channel.
 
 ### Rozwiązywanie problemów
-Jeśli masz jakiś problem zajrzyj na tę [[Troubleshooting]] stronę i spróbuj znaleść rozwiązanie.
+Jeśli masz jakiś problem zajrzyj na tę [[Troubleshooting]] stronę i spróbuj znaleźć rozwiązanie.
 
 ### Konfiguracja Nintendo DS/DSi/3DS/2DS
 1. Upewnij się że używasz dobrego kodu Action Replay Ds(i) (patrz poniżej) lub spatchowałeś swój ROM za pomocą WfcPatcher (patrz poniżej).  
@@ -26,7 +26,7 @@ Kody Action Replay Ds(i) są najstabilniejszą metodą by ominąć weryfikację 
 3. Użyj kodu który został zapisany w w pliku tekstowym.
 
 #### ROM patcher
-Jeśli nie chcesz lub nie możesz używać kodów Action Replay , możesz spatchować rom.
+Jeśli nie chcesz lub nie możesz używać kodów Action Replay, możesz spatchować rom.
 
 1. Pobierz najnowszą wersję WfcPatcher: https://github.com/AdmiralCurtiss/WfcPatcher/releases
 2. Przeciągnij swój ROM na WfcPatcher.exe.  
@@ -38,7 +38,7 @@ Jeśli nie chcesz lub nie możesz używać kodów Action Replay , możesz spatch
 1. Na Wii/Wii U wejdź w Internet Settings i wybierz połączenie z jakiego korzystarz.  
 2. Ustaw "Auto-obtain DNS" na "No".  
 3. Wpisz **104.131.93.87** w Primary DNS oraz Secondary DNS.  
-4. Zapisz Ustawienia i rzeprowadź test połączenia. Powinien się udać. Na Wii U, możesz wybrać także "End" by pominąć test połączenia.  
+4. Zapisz Ustawienia i przeprowadź test połączenia. Powinien się udać. Na Wii U, możesz wybrać także "End" by pominąć test połączenia.  
 5. Zainstaluj [brainslug](http://save-nintendo-wifi.com/brainslug.zip) na karcie SD. Poprostu wypakuj go na główny folder karty SD. (Nie działa z pendrive-ami.)  
 6. Uruchom Brainslug w Homebrew Channel i włóż grę w jaką chcesz grać.  
 
