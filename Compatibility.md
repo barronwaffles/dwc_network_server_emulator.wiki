@@ -39,7 +39,7 @@ Working is defined as matchmaking and friend games being playable.
 | Mario & Sonic at the Olympic Winter Games | Partialy Working | Rankings are not saved on server. |
 | Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
 | Mario vs. Donkey Kong - Mini-Land Mayhem! (U) | Not Working | Uses unemulated server functions to share level editor stages.|
-| Metroid Prime Hunters (U, J) | Working | Voice chat untested |
+| Metroid Prime Hunters (U, E, J) | Working | Voice chat untested |
 | Monster Rancher DS (U) | Working | |
 | Panzer Tactics DS (E) | Working | WFCReplay 0.5 fails to generate working patch (1/07/2014) |
 | Picross 3D (U) | Working | |
