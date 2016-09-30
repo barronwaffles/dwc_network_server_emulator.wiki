@@ -19,7 +19,7 @@ Status: Online
 
 Server Name: BeanJrFi
 
-DNS: 162.243.199.49
+DNS: 192.241.153.27
 
 Rules?: yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 
