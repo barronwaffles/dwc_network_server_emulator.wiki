@@ -2,7 +2,7 @@
 The following is a list of pre-generated [Action Replay DS(i)](https://github.com/polaris-/dwc_network_server_emulator/wiki#action-replay-dsi) codes for connecting to a new server.
 
 
-#Phantasy Star Zero (JP)
+####Phantasy Star Zero (JP)
 ```
 [C24J] PSZERO
 52068618 EE070F90
@@ -21,7 +21,7 @@ D2E11CCD 015E0012
 D2000000 00000000
 ```
 
-#Phantasy Star Zero (US)
+####Phantasy Star Zero (US)
 ```
 [C24E] PSZERO
 5206873C EE070F90
@@ -40,7 +40,7 @@ D2E0C7C1 015E0012
 D2000000 00000000
 ```
 
-#Star Fox Command (US)
+####Star Fox Command (US)
 ```
 [ASFE] STARFOX CMD
 52030480 EE070F90
