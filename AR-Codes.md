@@ -21,7 +21,7 @@ D2E11CCD 015E0012
 D2000000 00000000
 ```
 
-**Phantasy Star Zero (E)**
+**Phantasy Star Zero (U)**
 ```
 [C24E] PSZERO
 5206873C EE070F90
@@ -40,7 +40,7 @@ D2E0C7C1 015E0012
 D2000000 00000000
 ```
 
-**Star Fox Command (E)**
+**Star Fox Command (U)**
 ```
 [ASFE] STARFOX CMD
 52030480 EE070F90
