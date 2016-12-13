@@ -38,7 +38,7 @@ DNS : 52.48.186.241
 
 Server Name: Zeh_carioca
 
-Status: ONLINE
+Status: OFFLINE
 
 Rules?: yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 
