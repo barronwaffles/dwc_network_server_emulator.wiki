@@ -252,4 +252,6 @@ D2E81E55 03BB0151
 02008060 FAFFE0B7
 D2000000 00000000
 ```
+Many Pokemon NoSSL codes ;)
+https://github.com/mm201/pkmn-classic-framework/issues/11
 
