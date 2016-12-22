@@ -13,25 +13,19 @@ Custom domains are useful if you want to be able to domain patch a Wii game's do
 
 ## Registering a domain name
 
-First go to:
-    http://www.freenom.com/en/index.html?lang=en
+First go to: http://www.freenom.com/en/index.html?lang=en
 
-Then register a domain name. For this guide, I'm going to assume your domain name will be 
-    altwfc.tk
+Then register a domain name. For this guide, I'm going to assume your domain name will be `altwfc.tk`
 
 Depending on the domain name you search for, you might have more free TLD options. There is also the option of going paid, but free will do just what we need fine.
 
 The renewal/expiration should be set as high as you can go (12 months) so remember to re-new your domain name every 12 months.
 
 When you are asked about what you want to do with your domain, simply tell it to use your own DNS server and put in the following
-
-
-
+```
     NS11.CLOUDNS.NET
-
-
-
     NS12.CLOUDNS.NET
+```
 
 When asked to enter an IP address, simply leave it blank for both.
 
@@ -60,32 +54,14 @@ Make sure that all the name server are checked above and click create
 Once you've created the DNS zone it's time to set up the records. The record type we'll be working with is a CNAME record.
 
 Add the following CNAME records to your zone. In each of them enter your domain name/IP address (you should probably set up DDNS name for your server if you're doing this from home like I am)
-
-
+```
     *.gs
-
-
-
     conntest
-
-
-
     dls1
-
-
-
     nas
-
-
-
     naswii
-
-
-
     www
-
-
-
+```
 Once you've set your DNS records it's time to move onto the next step
 
 
@@ -96,47 +72,14 @@ Once you've set your DNS records it's time to move onto the next step
 
 In this next section we'll be looking at Apache virtual hosts, specifically reverse proxying.
 
-
 ## Setting it all up
 
 
 
-This next part is really easy and simple to do, just copy the apache virtual host files from this repository into 
+This next part is really easy and simple to do, just copy the apache virtual host files from this repository into `/etc/apache2/sites-available/`, and then make a copy of those files within that folder and replace "nintendowifi.net" with your domain. In this example our domain name is "altwfc.tk"
 
 
-    /etc/apache2/sites-available/
-
-
-And then make a copy of those files within that folder and replace "nintendowifi.net" with your domain. In this example our domain name is "altwfc.tk"
-
-
-
-What you need to do is go into each of the nintendowifi.net files you've copied and search and replace "nintendowifi.net" with "altwfc.tk" to make it quicker instead of manually typing it in each time.
-
-
-The enter
-
-
-    sudo a2ensite *
-
-
-to enable your newly created virtual hosts
-
-
-then enter
-
-
-    sudo apachectl graceful
-
-to make sure that everything checked out fine with your config
-
-then enter
-
-
-    sudo service apache2 restart
-
-you shouldn't get any errors
-
+What you need to do is go into each of the nintendowifi.net files you've copied and search and replace "nintendowifi.net" with "altwfc.tk" to make it quicker instead of manually typing it in each time. Then, enter `sudo a2ensite *` to enable your newly created virtual hosts. Then, enter `sudo apachectl graceful` to ensure the config is valid, then finally `sudo service apache2 restart`.
 
 
 # DONE!
