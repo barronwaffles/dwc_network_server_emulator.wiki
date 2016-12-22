@@ -20,8 +20,9 @@ Status: Online
 Server Name: BeanJrFi
 
 DNS: 192.241.153.27
+NOTE: If you are using Wii, use command `wit cp . --DEST ../dwc-images/ --update --psel=data --http --domain=beanjrfi.tk -vv` to patch ISO for server.
 
-Rules?: yes - no cheating - unless everyone approves. Code abuse will result in a ban.
+Rules?: Yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 
 Status: Online
 
@@ -42,8 +43,7 @@ Status: OFFLINE
 
 Rules?: yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 
-DNS : no. without dns, use the following command wit cp . --DEST ../dwc-images/ --update --psel=data --http --domain=wize.cloudns.pw -vv to convert your  ISO to access the server.
-
+DNS : No DNS. For Wii, Use the following command in the same folder as the wiimmfi-patcher's wit to patch your ISO: `wit cp . --DEST ../dwc-images/ --update --psel=data --http --domain=wize.cloudns.pw -vv` 
 
 --------------------------------------------------------------------------------------------------------------
 -----more servers coming soon-----
