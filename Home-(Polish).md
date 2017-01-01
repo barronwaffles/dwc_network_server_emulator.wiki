@@ -21,7 +21,7 @@ Jeśli masz jakiś problem zajrzyj na tę [[Troubleshooting]] stronę i spróbuj
 #### Action Replay DS(i)  
 Kody Action Replay Ds(i) są najstabilniejszą metodą by ominąć weryfikację serwera. To pozwoli także na połączenie się oryginalnych gier z serwerem. Potrzebujesz do tego Action Replay DS(i) (wydania kartidżowe) , flashcard (ROMy) lub emulator (ROMy) by użyć tego sposobu. Jednakże by wygenerować kod musisz posiadać dump oryginalnego kartridża lum jego ROM. Prawie każda gra ,jeżeli nie każda jest kompatybilna z tym sposobem.  
 
-1. Pobierz Prof. 9's WfcReplay v0.6 (wymaga .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
+1. Pobierz Prof. 9's WfcReplay v0.7 (wymaga .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
 2. Przeciągnij swój ROM na WfcReplay.exe.
 3. Użyj kodu który został zapisany w w pliku tekstowym.
 
