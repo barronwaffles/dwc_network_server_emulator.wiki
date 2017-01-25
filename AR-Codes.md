@@ -1,6 +1,11 @@
 ### HTTPS bypass Action Replay DS(i) Codes
 The following is a list of pre-generated [Action Replay DS(i)](https://github.com/polaris-/dwc_network_server_emulator/wiki#action-replay-dsi) codes for connecting to a new server.
 
+####Pokemon
+Ongoing list of Pokemon NoSSL Codes:
+https://github.com/mm201/pkmn-classic-framework/issues/11
+
+
 ####Diddy Kong Racing DS (US)
 ```
 [AWDE] DKRACINGDS
@@ -252,6 +257,4 @@ D2E81E55 03BB0151
 02008060 FAFFE0B7
 D2000000 00000000
 ```
-Many Pokemon NoSSL codes ;)
-https://github.com/mm201/pkmn-classic-framework/issues/11
 
