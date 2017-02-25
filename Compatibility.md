@@ -76,6 +76,7 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 
 | Game | Status | Notes|
 | ------- | :----: | ----- |
+| Bomberman Blitz (U) | Working | Opening Ranking results in error 90040. |
 | Uno (U) | Working | After games, winner attempts to contact ranking server and is disconnected with error 90040. |
 
 ### **Wii**  
