@@ -72,6 +72,12 @@ Note that *all* DS games (other than the Pokémon GTS) will give error 52200 whe
 
 Another note: All Disney DS games with the DGamer.com service got their online features removed (at least the ones through DGamer) in 2013 when Disney shut it down. (Ex. Alice in Wonderland, Club Penguin etc.)
 
+### **Nintendo DSi**  
+
+| Game | Status | Notes|
+| ------- | :----: | ----- |
+| Uno (U) | Working | After games, winner attempts to contact ranking server and is disconnected with error 90040. |
+
 ### **Wii**  
 | Game | Status | Notes |
 | ------- | :----: | ----- |
