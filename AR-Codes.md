@@ -6,24 +6,7 @@ Ongoing list of Pokemon NoSSL Codes:
 https://github.com/mm201/pkmn-classic-framework/issues/11
 
 
-####Diddy Kong Racing DS (US)
-```
-[AWDE] DKRACINGDS
-5207488C EE070F90
-E2000780 00000048
-CA02A20D 58CC4B0B
-D105429C 785C185B
-3301701C D1FA4224
-00A45E14 3202D005
-D3EF1909 881403A1
-4778E7F9 EE070F90
-E8BD801E 2F2F3A73
-D2E4F10D 0009000A
-00350079 00000120
-0207488C E92D401E
-02074890 FAFE2FBA
-D2000000 00000000
-```
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Diddy-Kong-Racing-DS-No-SSL">Diddy Kong Racing</A> 
 
 ####GRID (US)
 Untested
@@ -163,11 +146,7 @@ D2E11CCD 015E0012
 02068618 E92D401E
 0206861C FAFE5ECF
 D2000000 00000000
-```
-
- <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Diamond-No-SSL">Pokemon Diamond</A> 
-```
-
+``` 
 ####Ragnarok DS (US)
 ```
 [YRBE] RAGNAROKDS
