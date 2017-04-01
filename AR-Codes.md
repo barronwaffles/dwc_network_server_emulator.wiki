@@ -165,7 +165,9 @@ D2E11CCD 015E0012
 D2000000 00000000
 ```
 
-#### <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Diamond-No-SSL">Pokemon Diamond</A> 
+ <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Diamond-No-SSL">Pokemon Diamond</A> 
+```
+
 ####Ragnarok DS (US)
 ```
 [YRBE] RAGNAROKDS
