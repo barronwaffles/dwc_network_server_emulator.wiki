@@ -22,7 +22,11 @@ https://github.com/mm201/pkmn-classic-framework/issues/11
 
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Phantasy-Star-Zero-No-SSL">Phantasy Star Zero</A>
  
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Diamond-No-SSL">Pokemon Diamond</A> 
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Diamond-No-SSL">Pokemon Diamond</A> 
+
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Pearl-No-SSL">Pokemon Pearl</A>
+
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Platinum--No-SSL">Pokemon Platinum</A>
 
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Ragnarok-DS-No-SSL">Ragnarok DS</A> 
 
