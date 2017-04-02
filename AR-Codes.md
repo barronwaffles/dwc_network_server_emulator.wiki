@@ -21,6 +21,10 @@ https://github.com/mm201/pkmn-classic-framework/issues/11
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Need-for-Speed-ProStreet-No-SSL-(Not-tested)">Need for Speed ProStreet</A> 
 
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Phantasy-Star-Zero-No-SSL">Phantasy Star Zero</A>
+
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Black-No-SSL">Pokemon Black</A>
+
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Black2-No-SSL">Pokemon Black2</A>
  
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Diamond-No-SSL">Pokemon Diamond</A> 
 
