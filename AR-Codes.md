@@ -34,6 +34,10 @@ https://github.com/mm201/pkmn-classic-framework/issues/11
 
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-SoulSilver-No-SSL">Pokemon SoulSilver</A>
 
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-White-No-SSL">Pokemon White</A>
+
+<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-White2-No-SSL">Pokemon White2</A>
+
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Ragnarok-DS-No-SSL">Ragnarok DS</A> 
 
 <A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/StarFox-Command-No-SSL">StarFox Command</A> 
