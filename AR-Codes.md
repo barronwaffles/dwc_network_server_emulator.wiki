@@ -1,45 +1,44 @@
 ### HTTPS bypass Action Replay DS(i) Codes
-The following is a list of pre-generated [Action Replay DS(i)](https://github.com/polaris-/dwc_network_server_emulator/wiki#action-replay-dsi) codes for connecting to a new server.
+The following is a list of pre-generated [Action Replay DS(i)](https://github.com/polaris-/dwc_network_server_emulator/wiki#action-replay-dsi) codes for connecting to a new server.  
 
-####Pokemon
-Ongoing list of Pokemon NoSSL Codes:
-https://github.com/mm201/pkmn-classic-framework/issues/11
+- [Diddy Kong Racing](https://github.com/Link2738/dwc_network_server_emulator/wiki/Diddy-Kong-Racing-DS-No-SSL)  
 
+- [Grid DS](https://github.com/Link2738/dwc_network_server_emulator/wiki/Grid-DS-No-SSL-(Not-tested))  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Diddy-Kong-Racing-DS-No-SSL">Diddy Kong Racing</A> 
+- [JUMP! Stars Ultimate](https://github.com/Link2738/dwc_network_server_emulator/wiki/JUMP!-Stars-Ultimate-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Grid-DS-No-SSL-(Not-tested)">Grid DS</A> 
+- [MarioKart DS](https://github.com/Link2738/dwc_network_server_emulator/wiki/MarioKart-DS-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/JUMP!-Stars-Ultimate-No-SSL">JUMP! Stars Ultimate</A> 
+- [Metroid Prime Hunter](https://github.com/Link2738/dwc_network_server_emulator/wiki/Metroid-Prime-Hunter)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/MarioKart-DS-No-SSL">MarioKart DS</A> 
+- [Nanostray 2](https://github.com/Link2738/dwc_network_server_emulator/wiki/NanoStray-2-No-SSL-(Not-tested))  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Metroid-Prime-Hunter">Metroid Prime Hunter</A> 
+- [Need for Speed ProStreet](https://github.com/Link2738/dwc_network_server_emulator/wiki/Need-for-Speed-ProStreet-No-SSL-(Not-tested))  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/NanoStray-2-No-SSL-(Not-tested)">Nanostray 2</A> 
+- [Phantasy Star Zero](https://github.com/Link2738/dwc_network_server_emulator/wiki/Phantasy-Star-Zero-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Need-for-Speed-ProStreet-No-SSL-(Not-tested)">Need for Speed ProStreet</A> 
+- [Pokemon Black](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Black-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Phantasy-Star-Zero-No-SSL">Phantasy Star Zero</A>
+- [Pokemon Black2](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Black2-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Black-No-SSL">Pokemon Black</A>
+- [Pokemon Diamond](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Diamond-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Black2-No-SSL">Pokemon Black2</A>
- 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Diamond-No-SSL">Pokemon Diamond</A> 
+- [Pokemon Pearl](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Pearl-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Pearl-No-SSL">Pokemon Pearl</A>
+- [Pokemon Platinum](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Platinum--No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-Platinum--No-SSL">Pokemon Platinum</A>
+- [Pokemon SoulSilver](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-SoulSilver-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-SoulSilver-No-SSL">Pokemon SoulSilver</A>
+- [Pokemon White](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-White-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-White-No-SSL">Pokemon White</A>
+- [Pokemon White2](https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-White2-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Pokemon-White2-No-SSL">Pokemon White2</A>
+- [Ragnarok DS](https://github.com/Link2738/dwc_network_server_emulator/wiki/Ragnarok-DS-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Ragnarok-DS-No-SSL">Ragnarok DS</A> 
+- [StarFox Command](https://github.com/Link2738/dwc_network_server_emulator/wiki/StarFox-Command-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/StarFox-Command-No-SSL">StarFox Command</A> 
+- [Tetris DS](https://github.com/Link2738/dwc_network_server_emulator/wiki/Tetris-DS-No-SSL)  
 
-<A HREF="https://github.com/Link2738/dwc_network_server_emulator/wiki/Tetris-DS-No-SSL">Tetris DS</A> 
+### Pokemon
+Ongoing list of Pokemon NoSSL Codes:  
+- https://github.com/mm201/pkmn-classic-framework/issues/11  
