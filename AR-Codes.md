@@ -1,6 +1,6 @@
 ## HTTPS bypass Action Replay DS(i) Codes  
 
-The following is a list of pre-generated Action Replay DS(i) codes for connecting to a new server.  
+The following is a list of pre-generated [Action Replay DS(i)](https://github.com/polaris-/dwc_network_server_emulator/wiki#action-replay-dsi) codes for connecting to a new server.  
 
 
 | [0](#0) | [A](#a) | [B](#b)
