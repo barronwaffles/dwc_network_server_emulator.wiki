@@ -98,4 +98,18 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Super Smash Bros: Brawl (U) | Working | |
 | Tatsunoko VS. Capcom: Ultimate All Stars (U) | Working | |
 | Tetris Party Deluxe (E) | Working | |
+| TrackMania: Build to Race (U) | Not Working | Fails to connect with 40255. |
 | Worms: Battle Islands (U) | Not Working | Fails to connect with 98020. |
+
+### **WiiWare**  
+| Game | Status | Notes |
+| ------- | :----: | ----- |
+| Bomberman Blast (U) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Friend Room and Random Matchmaking works. |
+| Chess Challenge! (U) | Not Working | Fails to connect with 90040. |
+| Dr Mario Online Rx (U) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Friend Room and Random Matchmaking works. |
+| Excitebike: World Rally (U) / Excitebike: World Race (J) | Working | |
+| Onslaught (U) / MadSecta (J) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Fails at "getting statistics" concluding Ranked Battles with 90040. |
+| Overturn (U) | Not Working | Fails to connect with 90040. |
+| Snowboard Riot (U) / Board Warriors (J) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Friend Room and Random Matchmaking works. |
+| Tetris Party (U) | Working | |
+| Water Warfare (U) / Bang Bang Kids (J) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Friend Room and Random Matchmaking works. |
