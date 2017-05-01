@@ -36,19 +36,19 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 # Nintendo Wii/Wii U Configuration  
 **NOTE:** You must have a homebrew-capable Wii/Wii U to use the custom server; i.e., the Homebrew Channel must be installed (note that this voids your warranty). You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
-#### General configuration
+### General configuration
 Regardless of the method chosen to boot your games the following steps are required for connection :
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.  
 2. Set "Auto-obtain DNS" to "No".  
 3. Insert **104.131.93.87** into Primary DNS and Secondary DNS.  
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.  
 
-#### Playing via Disc
+### Playing via Disc
 Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card.
 * Extract it to the root folder of the SD card (it doesn't seem to work from a USB drive.)  
 * Start Brainslug via the Homebrew Channel and insert the game you want to play when prompted.  
 
-#### USB Loader
+### USB Loader
 **USB Loader GX** has a built-in solution for enabling connections to custom servers located under the loader configuration settings menu.
 * Find the 'Private Server' option and change the associated value to 'No-SSL'
 
