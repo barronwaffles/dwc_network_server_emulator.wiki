@@ -1,8 +1,8 @@
 ## Active Server List
 Please refrain from using the github report system to request assistance with connecting to these servers - use the guide or ask on a community forum.
 ***
-### Server Name: AltWFC
-* Status: Temporarily offline (1/05/2017)
+### Server Name: AltWFC (official)
+* Status: **Temporarily offline** (1/05/2017)
 * DNS: 104.131.93.87
 * Rules: None
 ***
