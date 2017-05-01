@@ -7,7 +7,7 @@ Be sure to delete your WFC profile or save file before connecting to the server 
 ### Troubleshooting
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
 
-### Nintendo DS/DSi/3DS/2DS Configuration
+# Nintendo DS/DSi/3DS/2DS Configuration
 1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the WfcPatcher (see below).  
 2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.  
 3. Choose "Options".  
@@ -31,18 +31,29 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
 3. Use ROM file that now has (AltWfc) at the end of its filename.
 
-### Nintendo Wii/Wii U Configuration  
+***
+
+# Nintendo Wii/Wii U Configuration  
 **NOTE:** You must have a homebrew-capable Wii/Wii U to use the custom server; i.e., the Homebrew Channel must be installed (note that this voids your warranty). You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
+#### General configuration
+Regardless of the method chosen to boot your games the following steps are required for connection :
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.  
 2. Set "Auto-obtain DNS" to "No".  
 3. Insert **104.131.93.87** into Primary DNS and Secondary DNS.  
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.  
-5. Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card. Just extract it to the root folder of the SD card. (It doesn't seem to work from a USB drive.)  
-6. Start Brainslug in the Homebrew Channel and insert the game you want to play.  
+
+#### Playing via Disc
+Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card.
+* Extract it to the root folder of the SD card (it doesn't seem to work from a USB drive.)  
+* Start Brainslug via the Homebrew Channel and insert the game you want to play when prompted.  
 
 #### USB Loader
-USB Loader GX has a build in fix for the use of servers like wiimmfi, but is disabled by default so you will have to enable it.
-Or you can use the Ocarina code instead (since Brainslug is for disks only) (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)  
+**USB Loader GX** has a built-in solution for enabling connections to custom servers located under the loader configuration settings menu.
+* Find the 'Private Server' option and change the associated value to 'No-SSL'
+
+Alternatively you can use the following Ocarina code (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z) 
+
+***
 
 If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc)  
