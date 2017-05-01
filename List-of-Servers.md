@@ -19,10 +19,10 @@ Please refrain from using the github report system to request assistance with co
 ***
 ### Server Name: AltWFC (clone)
 * Status: **Offline**
-* Rules: None
 * DNS: 52.48.186.241
+* Rules: None
 ***
 ### Server Name: Zeh_carioca
 * Status: **Offline**
-* Rules: Yes - no cheating - unless everyone approves. Code abuse will result in a ban.
 * DNS: No DNS. For Wii, Use the following command in the same folder as the wiimmfi-patcher's wit to patch your ISO: `wit cp . --DEST ../dwc-images/ --update --psel=data --http --domain=wize.cloudns.pw -vv` 
+* Rules: No cheating - unless everyone approves. Code abuse will result in a ban.
