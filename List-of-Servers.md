@@ -15,7 +15,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: Untitled
 * Status: Online
 * DNS: 172.104.88.237
-* Details: <https://github.com/barronwaffles/dwc_network_server_emulator/wiki>
+* Details: <https://github.com/barronwaffles/dwc_network_server_emulator/wiki/Server-Information>
 ***
 ### Server Name: AltWFC (clone)
 * Status: **Offline**
