@@ -6,6 +6,17 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Rules: None
 ***
+### Server Name: BeanJrFi
+* Status: Online
+* DNS: 104.238.144.225
+* Rules: Don't piss people off or you will get banned. Please submit hacker reports to kyle95wm@gmail.com with subject "BeanJrFi Hacker Report" or your email will not be opened or responded to. Please submit video proof via YT and specify the person's name and any other useful info.
+* NOTE: Server went through a rebuild on 2017-03-11 so all profile data has been deleted therefore you will need to re-create your profile data. Sorry!
+***
+### Server Name: Untitled
+* Status: Online
+* DNS: 172.104.88.237
+* Details: [Click here](https://github.com/barronwaffles/dwc_network_server_emulator/wiki/Server-Information)
+***
 ### Server Name: justincenteno99 - Server #1
 * Status: Online
 * DNS: 158.69.112.35 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d3.logicplex.me
@@ -17,17 +28,6 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 76.169.107.31 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d1.logicplex.me
 * Rules: None. Feel free to knock yourself out with Cheat Codes!
 * NOTE: Both Server #1 and Server #2 have different profile datas! Recommended to play on Server #1 as Server #2 may experience downtime issues.
-***
-### Server Name: BeanJrFi
-* Status: Online
-* DNS: 104.238.144.225
-* Rules: Don't piss people off or you will get banned. Please submit hacker reports to kyle95wm@gmail.com with subject "BeanJrFi Hacker Report" or your email will not be opened or responded to. Please submit video proof via YT and specify the person's name and any other useful info.
-* NOTE: Server went through a rebuild on 2017-03-11 so all profile data has been deleted therefore you will need to re-create your profile data. Sorry!
-***
-### Server Name: Untitled
-* Status: Online
-* DNS: 172.104.88.237
-* Details: [Click here](https://github.com/barronwaffles/dwc_network_server_emulator/wiki/Server-Information)
 ***
 ### Server Name: AltWFC (clone)
 * Status: **Offline**
