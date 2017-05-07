@@ -21,13 +21,19 @@ Please refrain from using the github report system to request assistance with co
 * Status: Online
 * DNS: 158.69.112.35 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d3.logicplex.me
 * Rules: None. Feel free to knock yourself out with Cheat Codes!
-* NOTE: Both Server #1 and Server #2 have different profile datas! Recommended to play on Server #1 as Server #2 may experience downtime issues.
+* NOTE: Server #1 and Server #2 and Server #3 have different profile datas! Server #3 is a bit unstable but should be fine to connect but may experience downtime.
 ***
 ### Server Name: justincenteno99 - Server #2
 * Status: Online
+* DNS: 107.170.209.113 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d2.logicplex.me
+* Rules: None. Feel free to knock yourself out with Cheat Codes!
+* NOTE: Server #1 and Server #2 and Server #3 have different profile datas! Server #3 is a bit unstable but should be fine to connect but may experience downtime.
+***
+### Server Name: justincenteno99 - Server #3
+* Status: Online
 * DNS: 76.169.107.31 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d1.logicplex.me
 * Rules: None. Feel free to knock yourself out with Cheat Codes!
-* NOTE: Both Server #1 and Server #2 have different profile datas! Recommended to play on Server #1 as Server #2 may experience downtime issues.
+* NOTE: Server #1 and Server #2 and Server #3 have different profile datas! Server #3 is a bit unstable but should be fine to connect but may experience downtime.
 ***
 ### Server Name: AltWFC (clone)
 * Status: **Offline**
