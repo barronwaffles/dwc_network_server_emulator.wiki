@@ -31,6 +31,20 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 2. Drag and drop the ROM file(s) onto WfcPatcher.exe.  
 3. Use ROM file that now has (AltWfc) at the end of its filename.
 
+#### NitroHax (3DS)
+Note: this is for 3DS users who have custom firmware and have the ability to install CIA files.
+
+1. Download PokeAcer's premade cheat file: https://raw.githubusercontent.com/PokeAcer/wiimmfi-cheatcodes/master/cheats.xml  
+AND (if your game is not included in this cheats file)  
+* Generate an Action Replay code for your desired game using Prof. 9's WfcReplay v0.7 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
+and use the generated code to make a custom cheats.xml  
++ NOTE: In order to make a custom cheats.xml, you will need the game ID, on top of having to edit an XML file. It is recommended to download PokeAcer's file and edit the name, id, and cheat.  
+2. Download the latest release of NitroHax (NitroHax.cia ONLY): https://github.com/ahezard/NitroHax3DS/releases
+3. Place both files on the root of your SD card
+4. Install and delete NitroHax.cia
+5. Launch NitroHax from the main menu
+6. Select your game from the list (if it is not automatically selected) and use the A button to enable a cheat. Once enabled, press START to launch the game. Once open, do not open the WFC settings, as it will remove the enabled cheat.
+
 ***
 
 # Nintendo Wii/Wii U Configuration  
