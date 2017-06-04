@@ -15,7 +15,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: WFZwei
 * Status: Online
 * DNS: 172.104.88.237
-* Details: [Click here](https://github.com/barronwaffles/dwc_network_server_emulator/wiki/Server-Information)
+* Details: <http://zwei.moe>
 ***
 ### Server Name: justincenteno99 - Server #1
 * Status: Online
