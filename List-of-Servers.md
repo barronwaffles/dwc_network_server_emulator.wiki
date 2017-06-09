@@ -25,7 +25,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: Hak-fi
 * Status: Online
 * DNS: 138.197.76.127
-* Rules: Hacking galore! All forms of hacking is allowed. Do not purposely freeze people or FTW. That's it! Have fun.
+* Rules: Hacking galore! All forms of hacking are allowed. Do not purposely freeze people or FTW. If you see someone purposely freezing the lobby and or FTW'ing to end the match early than please do take a video and send it to me on Discord at Hakr#7177. That's it! Have fun.
 ***
 ### Server Name: justincenteno99 - Server #1
 * Status: Online
