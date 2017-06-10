@@ -2,7 +2,7 @@
 Please refrain from using the github report system to request assistance with connecting to these servers - use the guide or ask on a community forum.
 ***
 ### Server Name: AltWFC (official)
-* Status: **Temporarily offline** (1/05/2017)
+* Status: Online
 * DNS: 104.131.93.87
 * Rules: None
 ***
