@@ -17,30 +17,40 @@ Working is defined as matchmaking and friend games being playable.
 | Game | Status | Notes|
 | ------- | :----: | ----- |
 | Advance Wars: Days of Ruin (U) | Working | |
+| Age of Empires - Mythologies (U) | Working | |
+| Arkanoid DS (U) | Working | |
 | Big Bang Mini (U/E) | Not Working | Requires additional gamestats server to work. |
+| Blue Dragon - Awakened Shadow (U) | Working | |
 | Bomberman Land Touch! 2 (U) | Working | |
 | Castlevania: Portrait of Ruin (E) | Working | |
 | Club House Games (U) | Working | |
 | Cookie & Cream (E) | Working | |
 | Custom Robo Arena (U) | Working | Emulator has timing issues (0.9.9) and stops at searching. Real consoles work fine. |
 | Dawn of Heroes (U) | Working | |
-| Diddy Kong Racing DS (U) | Working | |
+| Diddy Kong Racing DS (E,U) | Working | |
 | Dragon Quest Monsters Joker 2 (U) | Working | Wifi Battles only, not the World Monster Championship. |
 | Dramatic Dungeon - Sakura Taisen - Kimi Aru ga Tame (J) | Working | |
+| Dungeon Explorer (E,U) | Working | |
 | Elebits: The Adventures of Kai and Zero (U) | Working | |
 | Final Fantasy Crystal Chronicles: Echoes of Time (U/E) | Working | | 
 | Final Fantasy Fables: Chocobo Tales (U, E) | Working | |
 | Fire Emblem: Shadow Dragon (U) | Working | |
 | Fossil Fighters : Champions (U) | Working | Team Battles fail |
-| Gauntlet (U, E) | Working | |
+| Fullmetal Alchemist - Trading Card Game (U) | Working | |
+| Gauntlet (E,U) | Working | |
 | Jet Impulse (J) | Working | |
-| Jump Ultimate Stars (J) | Working | Voice chat untested |
+| Jump Ultimate Stars (J) | Working | |
 | The Legend of Zelda: Phantom Hourglass (U, E) | Working | |
-| Mario & Sonic at the Olympic Winter Games | Partialy Working | Rankings are not saved on server. |
+| Lost Magic (E,U) | Working | |
+| Luminous Arc (E,U) | Working | |
+| Mario & Sonic at the Olympic Winter Games | Partially Working | Rankings are not saved on server. |
 | Mario Kart DS (U, E) | Working | Emulators do not work due to timing issues. Works fine with real console |
 | Mario vs. Donkey Kong - Mini-Land Mayhem! (U) | Not Working | Uses unemulated server functions to share level editor stages.|
-| Metroid Prime Hunters (U, E, J) | Working | Voice chat untested |
+| Metroid Prime Hunters (U, E, J) | Working | |
 | Monster Rancher DS (U) | Working | |
+| Need for Speed: ProStreet (U) | Working | |
+| Need for Speed: Undercover (U) | Working | |
+| New International Track & Field (E,U) | Working | Community features are unavailable |
 | Panzer Tactics DS (E) | Working | |
 | Picross 3D (U) | Working | |
 | Phantasy Star Zero (U,J) | Working | |
@@ -53,14 +63,18 @@ Working is defined as matchmaking and friend games being playable.
 | Puyo Puyo!! 20th Anniversary (J) | Working | |
 | Puzzle Bobble Galaxy (E) | Working | |
 | Ragnarok DS (U) | Working | |
+| Race Driver - GRID (E) | Working | |
 | River King: Mystic Valley (U) | Working | |
 | Rune Factory 3 (J) | Not working | Keep 60000 even after rebuilding NWFC settings properly. It's a Wi-Fi score ranking service which requires players uploading scores to server. But it seems that the service doesn't exist on DWC at the moment. |
+| Sid Meier's Civilization Revolution (U) | Working | |
 | Sonic & Sega All-Stars Racing (U) | Working | |
 | Sonic Colours (E) | Working | |
+| Space Bust-A-Move (U) | Working | |
 | Space Invaders Extreme 2 (U) | Working | |
 | Star Fox Command (U) | Working | |
 | Steal Princess (U) | Working | |
 | Tetris DS (U) | Working | |
+| Tenchu Dark Secret (U) | Working | |
 | Tony Hawk's American Sk8land (U) | Not working | Community features require additional custom server |
 | WarioWare D.I.Y (U) | Working | Can Retrieve games |
 | Worms: Open Warfare 2 (U/E) | Working | |
@@ -82,17 +96,21 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 ### **Wii**  
 | Game | Status | Notes |
 | ------- | :----: | ----- |
-| Battalion Wars 2 (U) | Working | | 
+| Battalion Wars 2 (E,U) | Working | | 
 | Big Catch Bass Fishing 2 (E) | Working | |
 | Bleach Versus Crusade (J) | Working | |
+| Castlevania Judgment (E,U) | Working | |
 | The Conduit (E) | Working | |
 | The Conduit 2 (E,U) | Working | |
+| Deca Sports 2 (E,U) | Working | |
+| Deca Sports 3 (E,U) | Working | |
 | Dragon Ball Z: Budokai Tenkaichi 3 (E) | Working | Very dependent on low latency between players |
 | Eldar Saga (E) | Working | Seems to require low latency between players |
-| Endless Ocean (U) | Working | Needs to be tested again |
-| Endless Ocean 2: Adventures of the Deep (U) | Working | |
+| Endless Ocean (E,U) | Working | |
+| Endless Ocean 2: Adventures of the Deep (E,U) | Working | |
+| Fortune Street (E,U) | Working | |
 | Greg Hastings Paintball 2 (U) | Working | |
-| GTI Club: Supermini Festa! | Working | |
+| GTI Club: Supermini Festa! (E,U) | Working | |
 | The Last Story (U) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Very dependent on low latency between players. Random Matchmaking is currently inconclusive as a full team of 6 Players is required. Friend Matchmaking fully works. Deathmatches are subject to De-Syncs at their conclusion (via Dolphin, need confirmation on actual Wii Consoles), however all gained rewards are consistent amongst all players.|
 | Mario Kart Wii (E) | Working | |
 | Mario Strikers Charged (U) | Not Working | Fails at "getting statistics" with 98020. |
@@ -104,7 +122,9 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Tatsunoko VS. Capcom: Ultimate All Stars (U) | Working | |
 | Tetris Party Deluxe (E) | Working | |
 | TrackMania: Build to Race (U) | Not Working | Fails to connect with 40255. |
+| Winter Sports 3 (E,U) | Working | |
 | Worms: Battle Islands (U) | Not Working | Fails to connect with 98020. |
+| Yu-Gi-Oh 5d's - Duel Transer (U) | Working | |
 
 ### **WiiWare**  
 | Game | Status | Notes |
@@ -113,6 +133,7 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Chess Challenge! (U) | Not Working | Fails to connect with 90040. |
 | Dr Mario Online Rx (U) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Friend Room and Random Matchmaking works. |
 | Excitebike: World Rally (U) / Excitebike: World Race (J) | Working | |
+| Military Madness - Nectaris (E) | Working | |
 | Onslaught (U) / MadSecta (J) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Fails at "getting statistics" concluding Ranked Battles with 90040. |
 | Overturn (U) | Not Working | Fails to connect with 90040. |
 | Snowboard Riot (U) / Board Warriors (J) | Partially Working | Fails to display Wi-Fi Rankings with 90040. Friend Room and Random Matchmaking works. |
