@@ -12,11 +12,6 @@ Please refrain from using the github report system to request assistance with co
 * Rules: Don't piss people off or you will get banned. Please submit hacker reports to kyle95wm@gmail.com with subject "BeanJrFi Hacker Report" or your email will not be opened or responded to. Please submit video proof via YT and specify the person's name and any other useful info.
 * NOTE: Server went through a rebuild on 2017-06-13. This was due to moving to a different hosting provider. ALL PROFILE DATA HAS BEEN SAVED SO NO NEED TO RE-CREATE IT.
 ***
-### Server Name: BeanJrFi (backup/test server)
-* Status: **May or may not be online - server runs at CloudAtCost for testing purposes**
-* DNS: 64.137.254.226
-* Rules: Only approved consoles are allowed onto the server
-***
 ### Server Name: WFZwei
 * Status: Online
 * DNS: 172.104.88.237
