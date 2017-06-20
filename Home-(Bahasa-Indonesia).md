@@ -1,3 +1,5 @@
+**Bahasa lainnya:** [[Deutsch| Home (German)]], [[English|Home]], [[Polski|Home (Polish)]], [[Русский|Home (Русский)]], [[中文|Home (中文)]]
+
 Peladen (_server_) uji coba publik tersedia di **104.131.93.87**. Peladen ini dalam pengembangan aktif, jadi dapat mati atau dimulai ulang kapanpun.
 
 Pastikan untuk menghapus profil WFC atau _save file_ Anda sebelum menghubungkan ke peladen, jika tidak, peladen akan memberikan pesan kesalahan saat menghubungkan. Untuk DS, sebuah Action Replay DS(i), _flashcard_, atau _emulator_ dibutuhkan. Untuk Wii/Wii U, konsol Anda harus dapat menjalankan homebrew.
@@ -58,7 +60,7 @@ dan gunakan kode yang dibuat untuk membuat `cheats.xml` sendiri.
 Regardless of the method chosen to boot your games the following steps are required for connection:
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.
 2. Set "Auto-obtain DNS" to "No".
-3. Insert **104.131.93.87** into Primary DNS and Secondary DNS.
+3. Insert **104.131.93.87** into "Primary DNS" and "Secondary DNS".
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.
 
 ### Playing via Disc
@@ -68,7 +70,7 @@ Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card
 
 ### USB Loader
 **USB Loader GX** has a built-in solution for enabling connections to custom servers located under the loader configuration settings menu.
-* Find the 'Private Server' option and change the associated value to 'No-SSL'
+* Find the "Private Server" option and change the associated value to "No-SSL".
 
 Alternatively you can use the following Ocarina code (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
 
