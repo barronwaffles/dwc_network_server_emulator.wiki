@@ -1,4 +1,4 @@
-**Bahasa lainnya:** [[Deutsch| Home (German)]], [[English|Home]], [[Polski|Home (Polish)]], [[Русский|Home (Русский)]], [[中文|Home (中文)]]
+**Bahasa lainnya:** [[中文|Home (中文)]], [[Deutsch| Home (German)]], [[English|Home]], [[Polski|Home (Polish)]], [[Русский|Home (Русский)]]
 
 Peladen (_server_) uji coba publik tersedia di **104.131.93.87**. Peladen ini dalam pengembangan aktif, jadi dapat mati atau dimulai ulang kapanpun.
 
