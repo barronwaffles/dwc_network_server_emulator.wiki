@@ -1,4 +1,4 @@
-**Other languages:** [[Deutsch| Home (German)]], [[Bahasa Indonesia|Home (Bahasa Indonesia)]], [[Polski|Home (Polish)]], [[Русский|Home (Русский)]], [[中文|Home (中文)]]
+**Other languages:** [[中文|Home (中文)]], [[Deutsch| Home (German)]], [[Bahasa Indonesia|Home (Bahasa Indonesia)]], [[Polski|Home (Polish)]], [[Русский|Home (Русский)]]
 
 Public test server available at **104.131.93.87**. This server is being actively developed, so it may go down or be restarted at times.
 
@@ -10,7 +10,7 @@ If you have any issues connecting to the server and get an error code, take a lo
 ***
 
 # Nintendo DS/DSi/3DS/2DS Configuration
-1. Make sure you are using the right Action Replay DS(i) code (see below) or you have patched your ROM with the WfcPatcher (see below).
+1. Make sure you are using the right Action Replay DS(i) code ([see below](#action-replay-dsi)) or you have patched your ROM with the WfcPatcher ([see below](#rom-patcher)).
 2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.
 3. Choose "Options".
 4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.
