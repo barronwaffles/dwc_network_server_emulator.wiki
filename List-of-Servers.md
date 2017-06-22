@@ -29,8 +29,8 @@ Please refrain from using the github report system to request assistance with co
 * NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
 ***
 ### Server Name: justincenteno99 - Server #2
-* Status: Online
-* DNS: 76.169.107.31 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d1.logicplex.me
+* Status: **Offline**
+* DNS: **No DNS for now**
 * Rules: None. Feel free to knock yourself out with Cheat Codes!
 * NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
 ***
