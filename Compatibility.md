@@ -116,6 +116,7 @@ Another note: All Disney DS games with the DGamer.com service got their online f
 | Mario Strikers Charged (U) | Not Working | Fails at "getting statistics" with 98020. |
 | Octomania (U) | Working | |
 | Naruto Shippūden: Gekitō Ninja Taisen! Special (J) | Partially Working |  Fails at "getting statistics" concluding Ranked Battles with 90040. (Still records BP Gained/Lost from Ranked Battles) Fails to display Wi-Fi Rankings with 90040. |
+| Pokemon Battle Revolution (U) | Working | |
 | Raving Rabbids: Travel in Time (U) | Not Working | Fails to connect with 24101. |
 | Samurai Warriors 3 (E) | Working | |
 | Super Smash Bros: Brawl (U) | Working | |
