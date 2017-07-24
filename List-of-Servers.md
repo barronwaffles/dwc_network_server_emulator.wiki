@@ -7,10 +7,8 @@ Please refrain from using the github report system to request assistance with co
 * Rules: None
 ***
 ### Server Name: BeanJrFi
-* Status: Online
-* DNS: 107.191.41.159
-* Rules: Don't piss people off or you will get banned. Please submit hacker reports to kyle95wm@gmail.com with subject "BeanJrFi Hacker Report" or your email will not be opened or responded to. Please submit video proof via YT and specify the person's name and any other useful info.
-* NOTE: Server went through a rebuild on 2017-06-19. This was due to moving to a different hosting provider. ALL PROFILE DATA HAS BEEN SAVED SO NO NEED TO RE-CREATE IT.
+* Status: Discontinued
+* NOTE: Due to other financial priorities, this server is now discontinued until further notice. The profile database will be backed up in the event that the server is re-built. Thank you everyone for using BeanJrFi. I hope you all had fun.
 ***
 ### Server Name: WFZwei
 * Status: Online
