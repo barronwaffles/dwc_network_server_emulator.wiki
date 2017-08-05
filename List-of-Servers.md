@@ -15,11 +15,6 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 172.104.88.237
 * Details: <http://zwei.moe>
 ***
-### Server Name: Hak-fi
-* Status: Online
-* DNS: 138.197.76.127
-* Rules: Hacking galore! All forms of hacking are allowed. Do not purposely freeze people or FTW. If you see someone purposely freezing the lobby and or FTW'ing to end the match early than please do take a video and send it to me on Discord at Hakr#7177. That's it! Have fun.
-***
 ### Server Name: justincenteno99 - Server #1
 * Status: Online
 * DNS: 158.69.112.35 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d3.logicplex.me
