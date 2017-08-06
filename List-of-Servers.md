@@ -23,14 +23,12 @@ Please refrain from using the github report system to request assistance with co
 * Rules: CoWFC is based off the hacking element, but legits are also welcome. If a legit does appear in your worldwide, you may NOT target them.
  
 * At all times, the following is forbidden.
- 
-* FTW (for the win) hacking
-* Trolling
-* Freezing the lobby
-* Disconnecting the lobby
- 
-* By using CoWFC, you agree to abide by these rules or else you could be banned from accessing the server. 
+   FTW (for the win) hacking
+   Trolling
+   Freezing the lobby
+   Disconnecting the lobby
 
+* By using CoWFC, you agree to abide by these rules or else you could be banned from accessing the server. 
 * Please join the discord to learn more: https://discord.gg/CqQCeAK
 ## Inactive servers
 ### Server Name: BeanJrFi
