@@ -37,11 +37,7 @@ If you can't or don't want to use Action Replay cheats, you can patch your game 
 #### NitroHax (3DS)
 Note: this is for 3DS users who have custom firmware and have the ability to install CIA files.
 
-1. Download PokeAcer's premade cheat file: https://raw.githubusercontent.com/PokeAcer/wiimmfi-cheatcodes/master/cheats.xml  
-AND (if your game is not included in this cheats file)
-* Generate an Action Replay code for your desired game using Prof. 9's WfcReplay v0.7 (requires .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
-and use the generated code to make a custom `cheats.xml`.
-+ NOTE: In order to make a custom `cheats.xml`, you will need the game ID, on top of having to edit an XML file. It is recommended to download PokeAcer's file and edit the name, id, and cheat.
+1. Download the NobodySSL cheat list: https://github.com/barronwaffles/NobodySSL/tree/master/nitro
 2. Download the latest release of NitroHax (NitroHax.cia ONLY): https://github.com/ahezard/NitroHax3DS/releases
 3. Place both files on the root of your SD card.
 4. Install and delete `NitroHax.cia`.
