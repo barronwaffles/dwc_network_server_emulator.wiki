@@ -15,7 +15,7 @@ If you have any issues connecting to the server and get an error code, take a lo
 3. Choose "Options".
 4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.
 5. Set up a new wireless access point connection.
-6. Set "Auto-obtain DNS" to "No" and insert **104.131.93.87** into both "Primary DNS" and "Secondary DNS". Leave "Auto-obtain IP" on "Yes". (See picture 2.)
+6. Set "Auto-obtain DNS" to "No" and insert any of the DNS addresses from [[the server list page|List-of-Servers]] into both "Primary DNS" and "Secondary DNS". Leave "Auto-obtain IP" on "Yes". (See picture 2.)
 7. Save your settings and exit the menu.
 
 ![Picture 1](http://i.imgur.com/DurhBxs.png) ![Picture 2](http://i.imgur.com/x7dfPVw.png)
@@ -53,7 +53,7 @@ Note: this is for 3DS users who have custom firmware and have the ability to ins
 Regardless of the method chosen to boot your games the following steps are required for connection:
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.
 2. Set "Auto-obtain DNS" to "No".
-3. Insert **104.131.93.87** into "Primary DNS" and "Secondary DNS".
+3. Insert any of the DNS addresses from [[the server list page|List-of-Servers]] into "Primary DNS" and "Secondary DNS".
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.
 
 ### Playing via Disc
