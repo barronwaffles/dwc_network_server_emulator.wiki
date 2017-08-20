@@ -21,7 +21,7 @@ Please refrain from using the github report system to request assistance with co
 * Status: Online
 * DNS: 45.77.77.192
 * Details: <http://cowfc.com>
-* Rules: Please refer to our [Ruels](http://cowfc.com/?page=rules) page. You may also wish to refer to our [Error Codes](http://cowfc.com/?page=error%20codes) page. 
+* Rules: Please refer to our [Rules](http://cowfc.com/?page=rules) page. You may also wish to refer to our [Error Codes](http://cowfc.com/?page=error%20codes) page. 
 
 * By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
 * Please join the official Discord: https://discord.gg/CqQCeAK
