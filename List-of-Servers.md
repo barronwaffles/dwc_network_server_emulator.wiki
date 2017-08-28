@@ -27,9 +27,8 @@ Please refrain from using the github report system to request assistance with co
 * Please join the official Discord: https://discord.gg/CqQCeAK
 ***
 ### Server Name: BeanJrFi
-* Status: Temporarily Offline
-* Reason: Google Cloud is a piece of shit. Looking for a more effective alternative that is sure to work.
-* DNS: Unavailable
-* NOTE: This server is more along the lines of a test server. Everyone has access. You can use this server to demo things like the Admin page. You can get to the admin page by going to http://DNS:9009/banhammer. The login is admin:admin. This login can't be changed, so if you get banned or need your console activated, you can login and do it yourself. Just thought I'd spin this server up for fun. This server will also be used to test new code for new feature on CoWFC.
+* Status: Online
+* DNS: 45.77.82.8
+* NOTE: This server is more along the lines of a test server. Everyone has access. You can use this server to demo things like the Admin page. You can get to the admin page by going to http://45.77.82.8:9009/banhammer. The login is admin:admin. This login can't be changed, so if you get banned or need your console activated, you can login and do it yourself. Just thought I'd spin this server up for fun. This server will also be used to test new code for new feature on CoWFC.
 ***
 ## Inactive servers
