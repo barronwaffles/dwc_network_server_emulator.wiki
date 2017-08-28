@@ -25,8 +25,10 @@ Please refrain from using the github report system to request assistance with co
 
 * By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
 * Please join the official Discord: https://discord.gg/CqQCeAK
-## Inactive servers
-### Server Name: BeanJrFi
-* Status: Discontinued
-* NOTE: Due to other financial priorities, this server is now discontinued until further notice. The profile database will be backed up in the event that the server is re-built. Thank you everyone for using BeanJrFi. I hope you all had fun.
 ***
+### Server Name: BeanJrFi
+* Status: Online
+* DNS: 104.197.146.218
+* NOTE: This server is more along the lines of a test server. Everyone has access. You can use this server to demo things like the Admin page. You can get to the admin page by going to http://104.197.146.218:9009/banhammer. The login is admin:admin. This login can't be changed, so if you get banned or need your console activated, you can login and do it yourself. Just thought I'd spin this server up for fun. This server will also be used to test new code for new feature on CoWFC.
+***
+## Inactive servers
