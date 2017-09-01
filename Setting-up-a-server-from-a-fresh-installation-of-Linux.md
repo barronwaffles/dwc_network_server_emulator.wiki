@@ -1,5 +1,5 @@
 # Using the automated installer script
-
+# NOTE: THIS GUIDE IS WRITTEN TO SUPPORT UBUNTU 14.04. PLEASE USE WITH OTHER OS's AT YOUR OWN RISK!
 Grab a copy of the installer script:
 
     wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh
