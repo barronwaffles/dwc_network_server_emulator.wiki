@@ -15,7 +15,7 @@ Jika Anda mempunyai masalah menghubungkan ke peladen dan mendapat kode kesalahan
 3. Pilih "Options".
 4. Pilih "Erase Nintendo WFC Configuration". (Lihat gambar 1.) Ini akan membolehkan Anda untuk membuat Friend Code baru pada peladen baru untuk semua permainan. Ini hanya dilakukan sekali tiap konsol, bukan tiap permainan.
 5. Atur sambungan titik akses nirkabel (_wireless access point connection_) baru.
-6. Atur "Auto-obtain DNS" ke "No" dan masukkan **104.131.93.87** ke "Primary DNS" dan "Secondary DNS". Biarkan "Auto-obtain IP" ke "Yes". (Lihat gambar 2.)
+6. Atur "Auto-obtain DNS" ke "No" dan masukkan alamat DNS apapun dari [[halaman daftar server|List-of-Servers]] ke "Primary DNS" dan "Secondary DNS". Biarkan "Auto-obtain IP" ke "Yes". (Lihat gambar 2.)
 7. Simpan pengaturan Anda dan keluar menu.
 
 ![Gambar 1](http://i.imgur.com/DurhBxs.png) ![Gambar 2](http://i.imgur.com/x7dfPVw.png)
@@ -37,11 +37,7 @@ Jika Anda tidak dapat atau tidak mau menggunakan _cheat_ Action Replay, Anda dap
 #### NitroHax (3DS)
 Catatan: ini untuk pengguna 3DS yang memiliki firmware sendiri dan mempunyai kemampuan untuk memasang berkas CIA.
 
-1. Unduh berkas _cheat_ buatan PokeAcer: https://raw.githubusercontent.com/PokeAcer/wiimmfi-cheatcodes/master/cheats.xml  
-DAN (jika permainan Anda tidak termasuk dalam berkas _cheat_ ini)
-* Buat kode Action Replay untuk permainan yang diinginkan dengan Prof. 9's WfcReplay v0.7 (membutuhkan .NET 4.0): https://github.com/Prof9/wfcreplay/releases  
-dan gunakan kode yang dibuat untuk membuat `cheats.xml` sendiri.
-+ CATATAN: Agar dapat membuat `cheats.xml` sendiri, Anda akan butuh game ID, pada bagian atas berkas XML yang harus disunting. Disarankan untuk mengunduh berkasnya PokeAcer dan mengganti nama, id, dan cheat.
+1. Unduh daftar _cheat_ NobodySSL: https://github.com/barronwaffles/NobodySSL/tree/master/nitro
 2. Unduh rilis terkini dari NitroHax (HANYA `NitroHax.cia`): https://github.com/ahezard/NitroHax3DS/releases
 3. Taruh kedua berkas di bagian akar dari kartu SD.
 4. Pasang dan hapus `NitroHax.cia`.
@@ -60,7 +56,7 @@ dan gunakan kode yang dibuat untuk membuat `cheats.xml` sendiri.
 Regardless of the method chosen to boot your games the following steps are required for connection:
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.
 2. Set "Auto-obtain DNS" to "No".
-3. Insert **104.131.93.87** into "Primary DNS" and "Secondary DNS".
+3. Insert any of the DNS addresses from [[the server list page|List-of-Servers]] into "Primary DNS" and "Secondary DNS".
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.
 
 ### Playing via Disc
