@@ -6,12 +6,6 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Rules: None
 ***
-### Server Name: VaronFi
-* Status: Online
-* DNS: 24.218.177.103
-* Rules: Worldwide hacking is forbidden and will result in a ban. However regional/continental hacking is allowed and is not bannable.
-NOTE: Please join our Discord server here: https://discord.gg/8SyK9CS
-***
 ### Server Name: WFZwei
 * Status: Online
 * DNS: 172.104.88.237
@@ -32,4 +26,11 @@ NOTE: Please join our Discord server here: https://discord.gg/8SyK9CS
 * By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
 * Please join the official Discord: https://discord.gg/CqQCeAK
 ***
+### Server Name: VaronFi
+* Status: Online
+* DNS: 24.218.177.103
+* Rules: Worldwide hacking is forbidden and will result in a ban. However regional/continental hacking is allowed and is not bannable.
+NOTE: Please join our Discord server here: https://discord.gg/8SyK9CS
+***
+
 ## Inactive servers
