@@ -17,15 +17,6 @@ Please refrain from using the github report system to request assistance with co
 * Rules: None. Feel free to knock yourself out with Cheat Codes!
 * NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
 ***
-### Server Name: CoWFC
-* Status: Online
-* DNS: 45.77.77.192
-* Details: <http://cowfc.com>
-* Rules: Please refer to our [Rules](http://cowfc.com/?page=rules) page. You may also wish to refer to our [Error Codes](http://cowfc.com/?page=error%20codes) page. 
-
-* By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
-* Please join the official Discord: https://discord.gg/CqQCeAK
-***
 ### Server Name: VaronFi
 * Status: Online
 * DNS: 24.218.177.103
@@ -34,3 +25,13 @@ NOTE: Please join our Discord server here: https://discord.gg/8SyK9CS
 ***
 
 ## Inactive servers
+### Server Name: CoWFC
+* Status: Shutting Down
+* DNS: 45.77.77.192
+* Details: <http://cowfc.com>
+* Rules: Please refer to our [Rules](http://cowfc.com/?page=rules) page. You may also wish to refer to our [Error Codes](http://cowfc.com/?page=error%20codes) page. 
+
+* By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
+* Please join the official Discord: https://discord.gg/CqQCeAK
+NOTE: Due to personal matters of the owner at CoWFC, the owner has decided to possibly shut down the server. Updates will be posted here if anything is for sure. Otherwise, we may look at a shutdown within a. week.
+***
