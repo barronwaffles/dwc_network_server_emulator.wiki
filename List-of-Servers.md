@@ -33,5 +33,6 @@ NOTE: Please join our Discord server here: https://discord.gg/8SyK9CS
 
 * By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
 * Please join the official Discord: https://discord.gg/CqQCeAK
+
 NOTE: Due to personal matters of the owner at CoWFC, the owner has decided to possibly shut down the server. Updates will be posted here if anything is for sure. Otherwise, we may look at a shutdown within a. week.
 ***
