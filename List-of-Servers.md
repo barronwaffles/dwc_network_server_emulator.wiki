@@ -22,6 +22,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: VaronFi
 * Status: Online
 * DNS: 24.218.177.103
+* Website: https://varonfi.cf/
 * Rules: Worldwide hacking is forbidden and will result in a ban. However regional/continental hacking is allowed and is not bannable.
 NOTE: Please join our Discord server here: https://discord.gg/8SyK9CS
 ***
