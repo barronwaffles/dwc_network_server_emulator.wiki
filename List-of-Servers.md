@@ -20,10 +20,11 @@ Please refrain from using the github report system to request assistance with co
 * NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
 ***
 ### Server Name: VaronFi
-* Status: Online
+* Status: Online/Upgrades coming soon
 * DNS: 24.218.177.103
 * Website: https://varonfi.cf/
-* Rules: Worldwide hacking is forbidden and will result in a ban. However regional/continental hacking is allowed and is not bannable.
+* Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
+
 NOTE: Please join our Discord server here: https://discord.gg/pCDP28D
 ***
 
