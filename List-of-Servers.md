@@ -7,7 +7,14 @@ Please refrain from using the github report system to request assistance with co
 * Status: **Temporarily offline** (15/10/2017)
 * DNS: 104.131.93.87
 * Rules: None
-***
+*** 
+
+### Server Name: VaronFi
+* Status: Online/Upgrades coming soon
+* DNS: 24.218.177.103
+* Website: https://varonfi.cf/
+* Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
+
 ### Server Name: WFZwei
 * Status: Online
 * DNS: 172.104.88.237
@@ -19,12 +26,6 @@ Please refrain from using the github report system to request assistance with co
 * Rules: None. Feel free to knock yourself out with Cheat Codes!
 * NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
 ***
-### Server Name: VaronFi
-* Status: Online/Upgrades coming soon
-* DNS: 24.218.177.103
-* Website: https://varonfi.cf/
-* Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
-
 NOTE: Please join our Discord server here: https://discord.gg/pCDP28D
 ***
 
