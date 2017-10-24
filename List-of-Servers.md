@@ -12,6 +12,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: VaronFi
 * Status: Online/Upgrades coming soon
 * DNS: 24.218.177.103
+* Discord Server: https://discord.gg/w4Uqzvw
 * Website: https://varonfi.cf/
 * Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
 
