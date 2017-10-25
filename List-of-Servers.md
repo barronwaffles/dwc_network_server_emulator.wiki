@@ -28,7 +28,7 @@ Please refrain from using the github report system to request assistance with co
 * Rules: Please refer to our [Rules](http://cowfc.com/?page=rules) page. You may also wish to refer to our [Error Codes](http://cowfc.com/?page=error%20codes) page. 
 * By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
 * Please join the official Discord: https://discord.gg/CqQCeAK
-NOTE: Due to personal matters of the owner at CoWFC, the owner has decided to possibly shut down the server. Updates will be posted here if anything is for sure. Otherwise, we may look at a shutdown within a week.
+NOTE: Due to personal matters of the owner at CoWFC, the owner has decided to possibly shut down the server. Updates will be posted here if anything is for sure. Otherwise, we may look at a shutdown within a week. (Update) The owner has considered reviving the server in a year or so (from what's been saying) but we don't know for sure if the server will ever return.
 ***
 ### Server Name: justincenteno99 - Server #1
 * Status: **Offline** (25/10/17)
