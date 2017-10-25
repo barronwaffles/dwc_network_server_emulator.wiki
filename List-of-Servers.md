@@ -8,34 +8,31 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Rules: None
 *** 
-
-### Server Name: VaronFi
-* Status: Online/Upgrades coming soon
-* DNS: 24.218.177.103
-* Discord Server: https://discord.gg/w4Uqzvw
-* Website: https://varonfi.cf/
-* Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
-
 ### Server Name: WFZwei
 * Status: Online
 * DNS: 172.104.88.237
 * Details: <http://zwei.moe>
 ***
-### Server Name: justincenteno99 - Server #1
-* Status: Online
-* DNS: 158.69.112.35 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d3.logicplex.me
-* Rules: None. Feel free to knock yourself out with Cheat Codes!
-* NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
+### Server Name: VaronFi
+* Status: Online/Upgrades coming soon
+* DNS: 24.218.177.103
+* Discord Server: https://discord.gg/w4Uqzvw
+* Website: https://varonfi.cf/
+* Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks!
 
 ## Inactive servers
 ### Server Name: CoWFC
-* Status: Shutting Down
+* Status: **Offline** (25/10/17)
 * DNS: 45.77.77.192
 * Details: <http://cowfc.com> - now redirects to VaronFi
 * Rules: Please refer to our [Rules](http://cowfc.com/?page=rules) page. You may also wish to refer to our [Error Codes](http://cowfc.com/?page=error%20codes) page. 
-
 * By using CoWFC, you agree to abide by the rules or else you could be banned from accessing the server. 
 * Please join the official Discord: https://discord.gg/CqQCeAK
-
 NOTE: Due to personal matters of the owner at CoWFC, the owner has decided to possibly shut down the server. Updates will be posted here if anything is for sure. Otherwise, we may look at a shutdown within a week.
+***
+### Server Name: justincenteno99 - Server #1
+* Status: **Offline** (25/10/17)
+* DNS: 158.69.112.35 - If the DNS does not work, you can get around patching your Mario Kart Wii using the domain d3.logicplex.me
+* Rules: None. Feel free to knock yourself out with Cheat Codes!
+* NOTE: Server #1 and Server #2 have different profile datas! Server #2 is a bit unstable but should be fine to connect but may experience downtime.
 ***
