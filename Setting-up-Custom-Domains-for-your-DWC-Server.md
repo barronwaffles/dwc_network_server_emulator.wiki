@@ -1,7 +1,19 @@
 Custom domains are useful if you want to be able to domain patch a Wii game's domains so they connect to your server without requiring users to set a DNS. This post will cover
 -How to register a domain name
 
+# A new method
 
+Over the last 2 years, a script was developed that will help automate this.
+
+You can get the script my GitHub by running the following command:
+
+`wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/custom-dom-gen.sh && chmod +x custom-dom-gen.sh`
+
+Then run the script with:
+
+`./custom-dom-gen.sh`
+
+From here, you'll be asked to enter your domain. After this, accept all prompts, and the domain creattion process should begin.
 
 -How to set up the DNS records
 
