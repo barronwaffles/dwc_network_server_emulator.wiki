@@ -5,7 +5,7 @@ Custom domains are useful if you want to be able to domain patch a Wii game's do
 
 Over the last 2 years, a script was developed that will help automate this.
 
-You can get the script my GitHub by running the following command:
+You can get the script from my GitHub by running the following command:
 
 `wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/custom-dom-gen.sh && chmod +x custom-dom-gen.sh`
 
