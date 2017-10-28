@@ -1,5 +1,10 @@
 # Using the automated installer script
 # NOTE: THIS GUIDE IS WRITTEN TO SUPPORT UBUNTU 14.04. PLEASE USE WITH OTHER OS's AT YOUR OWN RISK!
+
+## NOTE 2: I have also added a tutorial on building your own CoWFC server. More info on this later.
+
+# Setting up polaris-'s DWC server
+
 Grab a copy of the installer script:
 
     wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh
@@ -147,3 +152,30 @@ Now you can try connecting to your server with any supported game! To do so, you
 Do note that you cannot connect to your own sever with a profile created on the official servers or any other server, and you cannot connect to any other server with a profile created on your server. You must delete your save file and/or the DS WFC profile every time you switch server.
 
 If you run into issues, please ask in the #altwfc IRC channel in Rizon.
+
+
+
+# Setting up the CoWFC fork
+
+The CoWFC fork runs slightly older code than the main repository. There are plans in the distant future to update the CoWFC code to a later version which will be PEP8 complient.
+
+What sets this fork apart from the others is, there is a real admin interface with HTML5 template, as well as an actual website. There will be no manual install instructions here, however you can build your own instance by running the following command:
+
+`mkdir /var/www && cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
+
+If you get an error like /var/www already exists, run this command:
+
+`cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
+
+** Please note, the script for CoWFC MUST be run on Ubuntu 14.04 or 16.04 for this to work.
+Your server will update the list of packages. You will be prompted to press enter, at the part where you add the PHP 7.1 repository.
+
+You will notice your server reboots shortly after this. Wait for your server to come back up, and then run the following command:
+`cd /var/www && ./cowfc.sh`
+
+The install will continue. Follow all instructions. Your server will reboot again after this.
+
+When the server comes back up, run the following command:
+`chmod 777 /var/www/dwc_network_server_emulator -R`
+
+You are done!
