@@ -3,21 +3,6 @@ Custom domains are useful if you want to be able to domain patch a Wii game's do
 * How to set up the DNS records
 * How to set up the Apache virtual hosts (yes you'll need Apache for this to work)
 
-# A new method
-
-Over the last 2 years, a script was developed that will help automate this.
-
-You can get the script from my GitHub by running the following command:
-
-`wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/custom-dom-gen.sh && chmod +x custom-dom-gen.sh`
-
-Then run the script with:
-
-`./custom-dom-gen.sh`
-
-From here, you'll be asked to enter your domain. After this, accept all prompts, and the domain creattion process should begin.
-
-
 # Starting off
 
 ## Registering a domain name
@@ -45,6 +30,23 @@ When asked to enter an IP address, simply leave it blank for both.
 
 Now that you've registered your domain name, and set your name servers to cloudns.net, it's time to actually go over to the website and make an account. The great thing about ClouDNS is, IT'S FREE!
 
+# A new method
+
+Over the last 2 years, a script was developed that will help automate this.
+
+You can get the script from my GitHub by running the following command:
+
+`wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/custom-dom-gen.sh && chmod +x custom-dom-gen.sh`
+
+Then run the script with:
+
+`./custom-dom-gen.sh`
+
+From here, you'll be asked to enter your domain. After this, accept all prompts, and the domain creattion process should begin. You may stop reading here
+
+# Manual setup below
+
+Below are the manual setup instructions for those who don't want to use the script, or maybe they just want to know "how the saussage was made".
 
 # Setting up the DNS
 
