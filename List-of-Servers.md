@@ -14,7 +14,7 @@ Please refrain from using the github report system to request assistance with co
 * Details: <http://zwei.moe>
 ***
 ### Server Name: VaronFi
-* Status: **Temporarily Offline Until Further Notice - due to a recent Denial of Service Attack + Upcomming Upgrades** (28/10/2017
+* Status: **Temporarily Offline Until Further Notice - due to a recent Denial of Service Attack + Upcomming Upgrades** (28/10/2017)
 * DNS: 24.218.177.103
 * Discord Server: https://discord.gg/w4Uqzvw
 * Website: https://varonfi.cf/
