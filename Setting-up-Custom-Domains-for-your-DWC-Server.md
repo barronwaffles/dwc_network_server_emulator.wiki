@@ -1,5 +1,7 @@
 Custom domains are useful if you want to be able to domain patch a Wii game's domains so they connect to your server without requiring users to set a DNS. This post will cover
--How to register a domain name
+* How to register a domain name
+* How to set up the DNS records
+* How to set up the Apache virtual hosts (yes you'll need Apache for this to work)
 
 # A new method
 
@@ -15,11 +17,6 @@ Then run the script with:
 
 From here, you'll be asked to enter your domain. After this, accept all prompts, and the domain creattion process should begin.
 
--How to set up the DNS records
-
-
-
--How to set up the Apache virtual hosts (yes you'll need Apache for this to work)
 
 # Starting off
 
