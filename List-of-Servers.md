@@ -19,7 +19,7 @@ Please refrain from using the github report system to request assistance with co
 * Discord Server: https://discord.gg/w4Uqzvw
 * Website: https://varonfi.cf/
 * Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
-*Tutorial: https://www.youtube.com/edit?o=U&video_id=eggYE1Dnn2Y
+* Tutorial: https://www.youtube.com/edit?o=U&video_id=eggYE1Dnn2Y
 
 ## Inactive servers
 ### Server Name: CoWFC
