@@ -163,6 +163,8 @@ What sets this fork apart from the others is, there is a real admin interface wi
 
 `mkdir /var/www && cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
 
+** The script must run as root.
+
 If you get an error like /var/www already exists, run this command:
 
 `cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
