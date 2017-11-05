@@ -17,7 +17,7 @@ Please refrain from using the github report system to request assistance with co
 * Status: **Online** (28/10/2017)
 * DNS: 24.218.177.103
 * Discord Server: https://discord.gg/w4Uqzvw
-* Website: https://varonfi.cf/
+* Website: http://varonfi.cf/
 * Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
 * Tutorial: https://www.youtube.com/edit?o=U&video_id=eggYE1Dnn2Y
 
