@@ -14,12 +14,12 @@ Please refrain from using the github report system to request assistance with co
 * Details: <http://zwei.moe>
 ***
 ### Server Name: VaronFi
-* Status: **Temporairly Offline** (28/10/2017)
+* Status: **Temporarily Offline** (28/10/2017)
 * DNS: 24.218.177.103
 * Discord Server: https://discord.gg/nKxFuny
 * Website: http://varonfi.cf/
-* Rules: Hacking is permitted until we seperate reigons. But if you join a room that is not hacking rn, don't hack, thanks! 
-* Tutorial: https://www.youtube.com/edit?o=U&video_id=eggYE1Dnn2Y
+* Rules: Hacking is permitted until we separate regions. If you join a room that isn't hacking, don't hack. Thanks! 
+* Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
 
 ## Inactive servers
 ### Server Name: CoWFC
