@@ -16,7 +16,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: VaronFi
 * Status: **Temporarily Offline** (28/10/2017)
 * DNS: 24.218.177.103
-* Discord Server: https://discord.gg/nKxFuny
+* Discord Server: https://discord.gg/nKxFuny - new server (11/7/2017)
 * Website: http://varonfi.cf/
 * Rules: Hacking is permitted until we separate regions. If you join a room that isn't hacking, don't hack. Thanks! 
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
