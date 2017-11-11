@@ -4,8 +4,8 @@ Please refrain from using the github report system to request assistance with co
 **Note**: Each of these servers will likely require a different WFC profile to connect (error code 60000) - for Wii users this often means a new save file per game, for DS users you can erase the WFC configuration as show in [[step 4|Home#nintendo-dsdsi3ds2ds-configuration]] of the setup guide.
 ***
 ### Server Name: AltWFC (official)
-* Status: **Online** (15/10/2017)
-* DNS: 172.104.88.237 (2nd server)
+* Status: **Temporarily offline** (15/10/2017)
+* DNS: 104.131.93.87
 * Rules: None
 *** 
 ### Server Name: WFZwei
