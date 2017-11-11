@@ -9,9 +9,11 @@ Please refrain from using the github report system to request assistance with co
 * Rules: None
 *** 
 ### Server Name: WFZwei
-* Status: Online
+* Status: **Online**
 * DNS: 172.104.88.237
-* Details: <http://zwei.moe>
+* Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
+* Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
+* Notes: Server is currently testing some modified services
 ***
 ### Server Name: VaronFi
 * Status: **Temporarily Offline** (28/10/2017)
