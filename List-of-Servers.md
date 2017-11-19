@@ -20,7 +20,7 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 45.77.98.67
 * Discord Server: https://discord.gg/nKxFuny - new server (11/7/2017)
 * Website: http://varonfi.cf/
-* Rules: Hacking is permitted until we separate regions. If you join a room that isn't hacking, don't hack. Thanks! 
+* Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server.  
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
 
 ## Inactive servers
