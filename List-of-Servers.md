@@ -22,6 +22,18 @@ Please refrain from using the github report system to request assistance with co
 * Website: http://varonfi.cf/
 * Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. https://varonfi.cf/?page=rules
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
+* NOTE: If you receive error code 23800, it means you are trying to login with an un-supported game. The following game IDs are supported. Some IDs are unknown:
+    * AMC - Mario Kart DS
+    * RMC - Mario Kart Wii
+    * CPU - ???
+    * IPG - ???
+    * IPK - ???
+    * RSB - Super Smash Bros: Brawl
+    * AMH - ???
+    * APA - ???
+
+If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
+
 * NOTE: Please refrain from changing your console identifiers frequently. Any console cannot have more than 1 MAC address tied to it. If you disobey this disclaimer, you will receive error code 23915 - "Console banned for identification abuse". In order to resolve this error code, please join our Discord server and message a moderator, giving as much detail as possible (console MAC, serial number, name, friend codes used in games, etc). You will be given another chance to join the server after we have reset the login counter for your console. We take console abuse very seriously at VaronFi, so you may only get 1 chance to change your ways. If you continue to abuse console information, you will be banned from VaronFi forever. 
 
 ## Inactive servers
