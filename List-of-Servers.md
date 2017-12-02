@@ -29,7 +29,7 @@ Please refrain from using the github report system to request assistance with co
     * IPG - ???
     * IPK - ???
     * RSB - Super Smash Bros: Brawl
-    * AMH - ???
+    * AMH - ??? (could be Metroid Prime Hunters)
     * APA - ???
 
 If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
