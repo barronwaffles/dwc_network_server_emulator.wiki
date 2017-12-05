@@ -31,6 +31,7 @@ Please refrain from using the github report system to request assistance with co
     * RSB - Super Smash Bros: Brawl
     * AMH - ??? (could be Metroid Prime Hunters)
     * APA - ???
+    * RPB - Pokemon Battle Revolution
 
 If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
 
