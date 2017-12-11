@@ -23,16 +23,16 @@ Please refrain from using the github report system to request assistance with co
 * Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. https://varonfi.cf/?page=rules
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
 * NOTE: If you receive error code 23800, it means you are trying to login with an un-supported game. The following game IDs are supported. Some IDs are unknown:
-    * AMC - Mario Kart DS
-    * RMC - Mario Kart Wii
+    * AMC - Mario Kart DS - NDS
+    * RMC - Mario Kart Wii - Wii
     * CPU - ???
     * IPG - ???
     * IPK - ???
-    * RSB - Super Smash Bros: Brawl
-    * AMH - ??? (could be Metroid Prime Hunters)
+    * RSB - Super Smash Bros: Brawl - Wii
+    * AMH - ??? (could be Metroid Prime Hunters) - NDS
     * APA - ???
-    * RPB - Pokemon Battle Revolution
-    * WUN - Tetris Party (Wiiware)
+    * RPB - Pokemon Battle Revolution - Wii
+    * WUN - Uno (Wiiware) - Wii
 
 If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
 
