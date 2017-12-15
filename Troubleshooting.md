@@ -3,6 +3,7 @@
 ### Error Codes
 * **20100**: Connection to the Access Point succeeded, but connection to the Wi-Fi Connection servers couldn't be established. Either you forgot to set the DNS and are trying to connect to the now-defunct official servers, or the custom server is currently down for maintenance. May also be a result of not properly patching your game to remove the SSL checks.
 * **23404**: Internal server error - To server admins: This usually means that Apache's virtual hosts aren't found on the server (or if nas_server.py is using port 80 when Apache is also using it) - naswii is returning HTTP 404
+* **23500**: Internal server error - To server admins: This might mean you haven't enabled Apache's proxy modules. On Ubuntu, try running `sudo a2enmod proxy*`
 * **23503**: Game server offline but reachable outside of game (i.e web server is up)
 * **23800**: Game not supported on your desired server. Some servers restrict what games are allowed. You must contact the server owner to determine what games are officially supported. You may also consult the List of Servers page.
 * **23888**: Console registered successfuly - awaiting activation. Some servers may have this feature enabled as a defence mechanism to thwart abusive users from circumventing bans. It may take 24 hours or longer for your console to activate. This is a MANUAL activation process, and is not automatic.
