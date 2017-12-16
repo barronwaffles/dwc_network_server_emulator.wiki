@@ -33,6 +33,7 @@ Please refrain from using the github report system to request assistance with co
     * APA - ???
     * RPB - Pokemon Battle Revolution - Wii
     * WUN - Uno (Wiiware) - Wii
+    * IRE - StarForce 2 - NDS
 
 If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
 
