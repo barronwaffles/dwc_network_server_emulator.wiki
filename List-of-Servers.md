@@ -8,12 +8,6 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Rules: None
 *** 
-### Server Name: MKWii.org
-* Status: **ONLINE**
-* DNS: Must patch the game using WIT/SZS for domain mkwii.org
-* Contact: Discord - zakmkw#8365
-* Server Info/Guide/FAQ/etc - http://mkwii.org/server/
-***
 ### Server Name: WFZwei
 * Status: **Online**
 * DNS: 172.104.88.237
@@ -44,7 +38,12 @@ Please refrain from using the github report system to request assistance with co
 If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
 
 * NOTE: Please refrain from changing your console identifiers frequently. Any console cannot have more than 1 MAC address tied to it. If you disobey this disclaimer, you will receive error code 23915 - "Console banned for identification abuse". In order to resolve this error code, please join our Discord server and message a moderator, giving as much detail as possible (console MAC, serial number, name, friend codes used in games, etc). You will be given another chance to join the server after we have reset the login counter for your console. We take console abuse very seriously at VaronFi, so you may only get 1 chance to change your ways. If you continue to abuse console information, you will be banned from VaronFi forever. 
-
+### Server Name: MKWii.org
+* Status: **ONLINE**
+* DNS: Must patch the game using WIT/SZS for domain mkwii.org
+* Contact: Discord - zakmkw#8365
+* Server Info/Guide/FAQ/etc - http://mkwii.org/server/
+***
 ## Inactive servers
 ### Server Name: CoWFC
 * Status: **Offline** (25/10/17)
