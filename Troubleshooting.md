@@ -26,8 +26,8 @@
 
 
 ### Port Forwarding
-The following ports are required for the server to connect to the servers or to make your own server reachable from the outside:  
+The following ports are required for the server to connect to the servers or to make your own server reachable from the outside. Please remember to also open the following ports on your Computer's Firewall.  
 **TCP**  
-Allow traffic to all destinations on ports: 28910, 29900, 29901, 29920, 80, and 443. Additionally open ports 9001 for internal stats page and 9009 for admin page for viewing list of registered consoles/profiles and for banning users.  
+Allow traffic to all destinations on ports: 53, 80, 443, 8000, 9000, 9002, 27500, 27900, 27901, 28910, 29900, 29901, and 29920. Additionally open ports 9001 for internal stats page and 9009 for admin page for viewing list of registered consoles/profiles and for banning users.  
 **UDP**  
-Allow all traffic to all destinations. (Necessary for peer-to-peer connections and game play).  
+Allow all traffic to all destinations (all ports 2 thru 65535). (Necessary for peer-to-peer connections and game play).  
