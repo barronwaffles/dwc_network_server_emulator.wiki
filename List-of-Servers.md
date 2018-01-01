@@ -8,6 +8,12 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Rules: None
 *** 
+### Server Name: MKWii.org
+* Status: **ONLINE**
+* DNS: Must patch the game using WIT/SZS for domain mkwii.org
+* Contact: Discord - zakmkw#8365
+* Server Info/Guide/FAQ/etc - http://mkwii.org/server/
+***
 ### Server Name: WFZwei
 * Status: **Online**
 * DNS: 172.104.88.237
