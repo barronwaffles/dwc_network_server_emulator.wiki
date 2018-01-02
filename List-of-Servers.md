@@ -44,6 +44,7 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 * Status: **ONLINE**
 * DNS: Must patch the game using WIT/SZS for domain mkwii.org
 * Forums for FAQ, Rules, Info, etc: http://mkwii.org/forum/
+* Forum thread for Domain Patching Guide - http://mkwii.org/forum/showthread.php?tid=11
 ***
 ## Inactive servers
 ### Server Name: CoWFC
