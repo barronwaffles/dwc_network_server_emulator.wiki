@@ -25,13 +25,13 @@ Please refrain from using the github report system to request assistance with co
 * NOTE: If you receive error code 23800, it means you are trying to login with an un-supported game. The following game IDs are supported. Some IDs are unknown:
     * AMC - Mario Kart DS - NDS
     * RMC - Mario Kart Wii - Wii
-    * CPU - Pokemon Platinum
-    * IPG - Pokemon SoulSilver
-    * IPK - Pokemon HeartGold
+    * CPU - Pokemon Platinum - NDS
+    * IPG - Pokemon SoulSilver - NDS
+    * IPK - Pokemon HeartGold - NDS
     * RSB - Super Smash Bros: Brawl - Wii
     * AMH - ??? (could be Metroid Prime Hunters) - NDS
-    * APA - Pokemon Pearl
-    * ADA - Pokemon Diamond
+    * APA - Pokemon Pearl - NDS
+    * ADA - Pokemon Diamond - NDS
     * RPB - Pokemon Battle Revolution - Wii
     * WUN - Uno (Wiiware) - Wii
     * YRV - StarForce 2 - NDS
