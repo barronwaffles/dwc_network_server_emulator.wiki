@@ -43,7 +43,7 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 ### Server Name: MKWii.org
 * Status: **ONLINE**
 * DNS: Must patch the game using WIT/SZS for domain mkwii.org
-* Contact: Discord - zakmkw#8365 (Interactive Forum coming soon)
+* Forums: http://mkwii.org/forum/
 * Server Info/Guide/FAQ/Rules/etc - http://mkwii.org/server/
 ***
 ## Inactive servers
