@@ -7,6 +7,7 @@ Please refrain from using the github report system to request assistance with co
 * Status: **Online** (1/2/2017) wproof: https://www.youtube.com/watch?v=fO9xvmuQcH8
 * DNS: 104.131.93.87
 * Rules: None
+* Discord (unofficial): https://discord.gg/HJnNY9z
 *** 
 ### Server Name: WFZwei
 * Status: **Online**
