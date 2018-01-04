@@ -11,8 +11,8 @@
 * **23913**: User ID creation denied for banned user
 * **23914**: Banned - Access to the server is denied. Your console is banned
 * **23915**: Banned - Too many changes to console identifiers. You may only use ONE (1) MAC address per Wii console. ** This is a VaronFi specific error code and is not present on any other server **
-* **23917 - Banned - Access to the server is denied for all related consoles and profiles.
-* **23921 - Login denied - Console is not known ** This error should never appear **
+* **23917** - Banned - Access to the server is denied for all related consoles and profiles.
+* **23921** - Login denied - Console is not known ** This error should never appear **
 * **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
 * **52100-52103**: Your DS can't contact the server. It could be a problem with your internet or the server could be temporarily offline.
 * **52200-52203**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
