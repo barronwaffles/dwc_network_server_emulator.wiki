@@ -49,6 +49,13 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 * Thread for Domain Patching Guide (ISO/WBFS) - http://mkwii.org/forum/showthread.php?tid=23
 * Thread for Domain Patching Guide (Riivo) - http://mkwii.org/forum/showthread.php?tid=11
 ***
+### Server Name: BeanJrFi (yes, back from the dead)
+* Status: **ONLINE**
+* DNS: 13.57.36.253
+* NOTE: I revived BeanJrFi as primarily a hobby. The more servers we have, the better!
+* NOTE 2: This server is being hosted on an Amazon EC2 instance. Feel free to give feedback.
+* NOTE 3: This server is running the latest code from Polaris
+**
 ## Inactive servers
 ### Server Name: CoWFC
 * Status: **Offline** (25/10/17)
