@@ -20,7 +20,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: VaronFi
 * Status: **OFFLINE - Web server is broken** (1/26/2018)
 * DNS: 45.77.98.67
-* Discord Server: New Server Underway! (11/7/2017)
+* Discord Server: https://discord.gg/WnhZNVK (11/7/2017)
 * Website: http://varonfi.cf/
 * Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. https://varonfi.cf/?page=rules
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
