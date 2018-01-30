@@ -44,10 +44,10 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 *** 
 ### Server Name: MKWii.org
 * Status: **ONLINE**
-* DNS: Must patch the game using WIT/SZS for domain mkwii.org
-* Forum for FAQ, Rules, Info, etc: http://mkwii.org/forum/forumdisplay.php?fid=4
-* Thread for Domain Patching Guide (ISO/WBFS) - http://mkwii.org/forum/showthread.php?tid=23
-* Thread for Domain Patching Guide (Riivo) - http://mkwii.org/forum/showthread.php?tid=11
+* DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
+* FAQ, Rules, Info, etc: http://mkwii.org/server/
+* Domain Patching Guide - http://mkwii.org/server/isoguide/
+* NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. Server performance, capacity, stability, and peer-to-peer connection is better than ALTWFC.
 ***
 ### Server Name: BeanJrFi (yes, back from the dead)
 * Status: **ONLINE**
