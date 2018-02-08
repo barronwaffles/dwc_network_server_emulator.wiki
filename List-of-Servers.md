@@ -18,7 +18,7 @@ Please refrain from using the github report system to request assistance with co
 * Notes: Server is currently testing some modified services
 ***
 ### Server Name: VaronFi
-* Status: **OFFLINE - Web server is broken** (1/26/2018)
+* Status: **ONLINE** (2/7/2018)
 * DNS: 45.77.98.67
 * Discord Server: https://discord.gg/WnhZNVK (11/7/2017)
 * Website: http://varonfi.cf/
