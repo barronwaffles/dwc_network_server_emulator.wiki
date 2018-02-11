@@ -21,6 +21,7 @@ Please refrain from using the github report system to request assistance with co
 * Status: **ONLINE** (2/7/2018)
 * DNS: 45.77.98.67
 * Discord Server: https://discord.gg/WnhZNVK (11/7/2017)
+* Donations to VaronFi: https://www.paypal.me/VaronBrosProductions
 * Website: http://varonfi.cf/
 * Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. https://varonfi.cf/?page=rules
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
