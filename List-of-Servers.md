@@ -8,7 +8,7 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Stats: http://104.131.93.87:9001/
 * Rules: None
-* Discord (unofficial): **EXPIRED INVITE LINK WAS HERE**
+* Discord (unofficial): https://discord.gg/HJnNY9z
 *** 
 ### Server Name: WFZwei
 * Status: **Online**
