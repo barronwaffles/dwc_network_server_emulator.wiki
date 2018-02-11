@@ -50,17 +50,15 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 * Domain Patching Guide - http://mkwii.org/server/isoguide/
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
-### Server Name: BeanJrFi (yes, back from the dead)
+### Server Name: Notendo WFC
 * Status: **ONLINE**
 * DNS: 13.57.36.253
 * Error Codes: http://13.57.36.253/?page=error%20codes
 * Rules: http://13.57.36.253/?page=rules
 * Stats: http://13.57.36.253/?page=stats
 * Recent Bans: http://13.57.36.253/?page=ban%20logs
-* NOTE: I revived BeanJrFi as primarily a hobby. The more servers we have, the better!
-* NOTE 2: This server is being hosted on an Amazon EC2 instance. Feel free to give feedback.
-* NOTE 3: This server is running the latest code from CoWFC's fork
-* NOTE 4: The only game enabled on BeanJrFi is Mario Kart Wii
+* NOTE - The only games enabled on Notendo WFC is Mario Kart Wii and Mario Kart DS
+
 **
 ## Inactive servers
 ### Server Name: CoWFC
