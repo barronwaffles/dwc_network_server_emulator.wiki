@@ -50,8 +50,9 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 * Domain Patching Guide - http://mkwii.org/server/isoguide/
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
-### Server Name: Notendo WFC
+### Server Name: Notendo Wi-Fi Connection
 * Status: **ONLINE**
+* Discord: https://discord.gg/Np7SQ44
 * DNS: 13.57.36.253
 * Error Codes: http://13.57.36.253/?page=error%20codes
 * Rules: http://13.57.36.253/?page=rules
