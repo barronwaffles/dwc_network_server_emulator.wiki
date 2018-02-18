@@ -23,7 +23,7 @@ Please refrain from using the github report system to request assistance with co
 * Discord Server: https://discord.gg/WnhZNVK (11/7/2017)
 * Donations to VaronFi: https://www.paypal.me/VaronBrosProductions
 * Website: http://varonfi.cf/
-* Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. https://varonfi.cf/?page=rules
+* Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. http://varonfi.cf/?page=rules
 * Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
 * NOTE: If you receive error code 23800, it means you are trying to login with an un-supported game. The following game IDs are supported. Some IDs are unknown:
     * AMC - Mario Kart DS - NDS
