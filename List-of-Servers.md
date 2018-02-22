@@ -17,32 +17,6 @@ Please refrain from using the github report system to request assistance with co
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 * Notes: Server is currently testing some modified services
 ***
-### Server Name: VaronFi
-* Status: **ONLINE** (2/7/2018)
-* DNS: 45.77.98.67
-* Discord Server: https://discord.gg/WnhZNVK (11/7/2017)
-* Donations to VaronFi: https://www.paypal.me/VaronBrosProductions
-* Website: http://varonfi.cf/
-* Rules: Hacking in Worldwides is forbidden but hacking in Regionals (or our cheat region) is fine. For more info, join our Discord Server. http://varonfi.cf/?page=rules
-* Tutorial: https://www.youtube.com/watch?v=eggYE1Dnn2Y
-* NOTE: If you receive error code 23800, it means you are trying to login with an un-supported game. The following game IDs are supported. Some IDs are unknown:
-    * AMC - Mario Kart DS - NDS
-    * RMC - Mario Kart Wii - Wii
-    * CPU - Pokemon Platinum - NDS
-    * IPG - Pokemon SoulSilver - NDS
-    * IPK - Pokemon HeartGold - NDS
-    * RSB - Super Smash Bros: Brawl - Wii
-    * AMH - ??? (could be Metroid Prime Hunters) - NDS
-    * APA - Pokemon Pearl - NDS
-    * ADA - Pokemon Diamond - NDS
-    * RPB - Pokemon Battle Revolution - Wii
-    * WUN - Uno (Wiiware) - Wii
-    * YRV - StarForce 2 - NDS
-
-If you wish to have a game added to VaronFi, please suggest it in the Discord group, providing the 4 character game ID.
-
-* NOTE: Please refrain from changing your console identifiers frequently. Any console cannot have more than 1 MAC address tied to it. If you disobey this disclaimer, you will receive error code 23915 - "Console banned for identification abuse". In order to resolve this error code, please join our Discord server and message a moderator, giving as much detail as possible (console MAC, serial number, name, friend codes used in games, etc). You will be given another chance to join the server after we have reset the login counter for your console. We take console abuse very seriously at VaronFi, so you may only get 1 chance to change your ways. If you continue to abuse console information, you will be banned from VaronFi forever. 
-*** 
 ### Server Name: MKWii.org
 * Status: **ONLINE**
 * DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
@@ -62,6 +36,15 @@ If you wish to have a game added to VaronFi, please suggest it in the Discord gr
 
 **
 ## Inactive servers
+
+### Server Name: VaronFi
+* Status: **OFFLINE** (2/22/2018)
+* Note From Hoster: I (BeanJr) have decided that it would be best to discontinue the VaronBros Nintendo server dubbed "VaronFi", with interests to my financial situation. In addition to these reasons, I'm also discontinuing the server due to lack of activity and development. The Notendo Wi-Fi Connection staff are currently in talks with VaronBros for a merger. The bright side to this is, everyone will be on one server, instead of multiple. The amount of servers on this page has fragmented the Nintendo WFC community a lot. Wiimmfi may be the better alternative, but the rules for it are too strict for the minority of the community that want the freedom to do as they choose. 
+
+Due to this closure, all profiles that are registered with a VaronFi identification are now void, and can no longer be used. I would like to give a special thanks to the 200+ people who played on the server. The life of VaronFi has helped me to come up wtih new server code ideas to make the server function better as a whole. If Varon wants to yell at me for deleting the server, that's his perogitive. Since I am the one hosting the VPS, my dicision is final. If anyone would like to pick up where they left off, then head on over to Notendo WFC. We may be a small community, but we're working hard to reach out to other small communities.
+
+*** 
+
 ### Server Name: CoWFC
 * Status: **Offline** (25/10/17)
 * Details: <http://cowfc.com> - now redirects to Notendo Wi-Fi Connection
