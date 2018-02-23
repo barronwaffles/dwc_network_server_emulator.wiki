@@ -15,7 +15,6 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 172.104.88.237
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
-* Notes: Server is currently testing some modified services
 ***
 ### Server Name: MKWii.org
 * Status: **ONLINE**
