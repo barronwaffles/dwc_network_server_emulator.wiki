@@ -38,9 +38,9 @@ Please refrain from using the github report system to request assistance with co
 
 ### Server Name: VaronFi
 * Status: **OFFLINE** (2/22/2018)
-* Note From Hoster: I (BeanJr) have decided that it would be best to discontinue the VaronBros Nintendo server dubbed "VaronFi", with interests to my financial situation. In addition to these reasons, I'm also discontinuing the server due to lack of activity and development. The Notendo Wi-Fi Connection staff are currently in talks with VaronBros for a merger. The bright side to this is, everyone will be on one server, instead of multiple. The amount of servers on this page has fragmented the Nintendo WFC community a lot. Wiimmfi may be the better alternative, but the rules for it are too strict for the minority of the community that want the freedom to do as they choose. 
+* Note From Owner:
 
-Due to this closure, all profiles that are registered with a VaronFi identification are now void, and can no longer be used. I would like to give a special thanks to the 200+ people who played on the server. The life of VaronFi has helped me to come up wtih new server code ideas to make the server function better as a whole. If Varon wants to yell at me for deleting the server, that's his perogitive. Since I am the one hosting the VPS, my dicision is final. If anyone would like to pick up where they left off, then head on over to Notendo WFC. We may be a small community, but we're working hard to reach out to other small communities.
+Hello, I'm Varon, the owner of the VaronBros Discord Community and the community in all. I wanted to say, VaronFi had a great launch, but now it's time for it to go. The mass inactivity and the financial problems are starting to intervine into our personal matters, and we thought it was best to cut support from the server. I won't say this is the end of the chapter, since Notendo will acquire VaronFi services only. The VaronBros discord community will not merge, however. If you like gaming and tech, as well as the Wii itself, come join our discord server (if you haven't already) by using this universal invite link:  https://discord.gg/WnhZNVK
 
 *** 
 
