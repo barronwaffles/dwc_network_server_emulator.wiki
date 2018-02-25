@@ -4,17 +4,17 @@ Please refrain from using the github report system to request assistance with co
 **Note**: Each of these servers will likely require a different WFC profile to connect (error code 60000) - for Wii users this often means a new save file per game, for DS users you can erase the WFC configuration as show in [[step 4|Home#nintendo-dsdsi3ds2ds-configuration]] of the setup guide.
 ***
 ### Server Name: AltWFC (official)
-* Status: **Temporarily offline** (24/2/2018)
+* Status: **Online**
 * DNS: 104.131.93.87
 * Stats: http://104.131.93.87:9001/
 * Rules: None
-* Discord (unofficial): https://discord.gg/HJnNY9z
+* Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 *** 
 ### Server Name: WFZwei
 * Status: **Online**
 * DNS: 172.104.88.237
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
-* Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
+* Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 ***
 ### Server Name: MKWii.org
 * Status: **ONLINE**
