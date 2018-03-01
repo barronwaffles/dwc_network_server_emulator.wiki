@@ -65,7 +65,7 @@ Instale o [brainslug](http://save-nintendo-wifi.com/brainslug.zip) no seu cartã
 O **USB Loader GX** tem uma solução integrada para permitir conexões com servidores personalizados, localizada no menu de configurações da configuração do loader.
 * Encontre a opção "Private Server" e altere o valor associado para "No-SSL".
 
-Alternativamente, você pode usar o seguinte código Ocarina (agradeça ao FIX94 do GBAtemp por fazer este código): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Fonte](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
+Alternativamente, você pode usar o seguinte código Ocarina (agradeça ao FIX94 do GBAtemp por fazer este código): [Código Ocarina](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Fonte](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
 
 ***
 
