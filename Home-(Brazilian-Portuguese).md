@@ -2,7 +2,7 @@
 
 Servidor de teste público disponível em **104.131.93.87**. Este servidor está sendo desenvolvido ativamente, então pode cair ou ser reiniciado às vezes.
 
-Certifique-se de excluir seu perfil WFC ou salvar o arquivo antes de se conectar ao servidor, ou então ele lhe dará um erro quando você se conectar. Para o DS, é necessário um Action Replay DS(i), flashcard ou emulador. Para o Wii/Wii U, seu console deve poder executar homebrews.
+Certifique-se de excluir seu perfil do WFC ou salvar o arquivo antes de se conectar ao servidor, ou então ele lhe dará um erro quando você se conectar. Para o DS, é necessário um Action Replay DS(i), flashcard ou emulador. Para o Wii/Wii U, seu console deve poder executar homebrews.
 
 ### Solução de problemas
 Se você tiver problemas para se conectar ao servidor e obter um código de erro, dê uma olhada na página [[Troubleshooting|Troubleshooting (Brazilian Portuguese)]] para ver o que eles significam.
