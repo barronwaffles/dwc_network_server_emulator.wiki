@@ -1,4 +1,4 @@
-**Other languages:** [[中文|Home (中文)]], [[Deutsch| Home (German)]], [[Bahasa Indonesia|Home (Bahasa Indonesia)]], [[Polski|Home (Polish)]], [[Русский|Home (Русский)]]
+**Other languages:** [[Bahasa Indonesia|Home (Bahasa Indonesia)]], [[Deutsch|Home (German)]], [[Polski|Home (Polish)]], [[Português do Brasil|Home (Brazilian Portuguese)]], [[Русский|Home (Русский)]], [[中文|Home (中文)]]
 
 Public test server available at **104.131.93.87**. This server is being actively developed, so it may go down or be restarted at times.
 
