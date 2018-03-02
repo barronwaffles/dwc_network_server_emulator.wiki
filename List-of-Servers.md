@@ -27,11 +27,11 @@ Please refrain from using the github report system to request assistance with co
 * Status: **ONLINE**
 * Discord: https://discord.gg/Np7SQ44
 * DNS: 13.57.36.253
-* Error Codes: http://13.57.36.253/?page=error%20codes
-* Rules: http://13.57.36.253/?page=rules
-* Stats: http://13.57.36.253/?page=stats
-* Recent Bans: http://13.57.36.253/?page=ban%20logs
-* NOTE - The only games enabled on Notendo WFC is Mario Kart Wii and Mario Kart DS
+* Error Codes: http://notendo.cf/?page=error%20codes
+* Rules: http://notendo.cf/?page=rules
+* Stats: http://notendo.cf/?page=stats
+* Recent Bans: http://notendo.cf/?page=ban%20logs
+* NOTE - The only games enabled on Notendo WFC is Mario Kart Wii, Mario Kart DS and Uno for Wii and DSI
 
 **
 ## Inactive servers
