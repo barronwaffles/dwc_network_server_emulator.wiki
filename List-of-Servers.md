@@ -9,6 +9,7 @@ Please refrain from using the github report system to request assistance with co
 * Stats: http://104.131.93.87:9001/
 * Rules: None
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
+* Rebuilt Discord server: https://discord.gg/rUzY4zV
 *** 
 ### Server Name: WFZwei
 * Status: **Online**
