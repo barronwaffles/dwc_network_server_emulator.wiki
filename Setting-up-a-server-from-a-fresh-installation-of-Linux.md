@@ -17,21 +17,17 @@ And run the script:
 
     sudo ./install.sh
 
-Note: The script needs to run as root, as it has the capability to install various software necessary to run the server. It must also be run in your pwd (present working directory) otherwise the script will not let you run it. Your OS must support apt as a package manager for the script to run as well.
+Note: The script needs to run as root, as it can install the various software necessary to run the server. It must also be run in your pwd (present working directory) otherwise the script will not let you run it. Your OS must support apt as a package manager for the script to run as well.
 
-Note: Before attempting to run the master_server.py do an "ls -l" outside of the directory "dwc_network_server_emulator" and see if the git is being owned by root. If it IS you'll have to change this so that it is owned by you by typing:
+Note: Once you reboot after the final steps of installation, that's it! You don't need to start anything. The server will start on every boot.
 
-    sudo chown yourusername:yourusername dwc_network_server_emulator/ -R
-
-What this will do is recursively make every file inside of that directory owned by you and the group you're in (usually your username)
-
-NOTE 2: The script is being maintained by me (kyle95wm) so please go to the dwc_network_installer repo and post any issues you may have, or suggestions for new enhancements to the script.
+NOTE 2: The script is being maintained by me (kyle95wm) so please go to the dwc_network_installer repo and post any issues you may have or suggestions for new enhancements to the script.
 
 # Setting up the CoWFC fork
 
-The CoWFC fork runs slightly older code than the main repository. There are plans in the distant future to update the CoWFC code to a later version which will be PEP8 complient.
+The CoWFC fork runs slightly older code than the central repository. There are plans in the distant future to update the CoWFC system to a later version which will be PEP8 compliant.
 
-What sets this fork apart from the others is, there is a real admin interface with HTML5 template, as well as an actual website. There will be no manual install instructions here, however you can build your own instance by running the following command:
+What sets this fork apart from the others is, there is a real admin interface with an HTML5 template, as well as an actual website. There will be no manual install instructions here. However, you can build your instance by running the following command:
 
 `mkdir /var/www ; cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
 
