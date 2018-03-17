@@ -13,8 +13,8 @@
 * **23915**: Banned - Too many changes to console identifiers. You may only use ONE (1) MAC address per Wii console. ** This is a VaronFi specific error code and is not present on any other server **
 * **23917** - Banned - Access to the server is denied for all related consoles and profiles.
 * **23921** - Login denied - Console is not known ** This error should never appear **
-* **51300-51399**: The Wii is unable to connect to the access point. Double-check the settings and try again.  
-* **52100-52103**: Your DS can't contact the server. It could be a problem with your internet or the server could be temporarily offline.
+* **51300-51399**: The console is unable to connect to the access point. Double-check the settings and try again.  
+* **52100-52103**: The console can't contact the server. It could be a problem with your internet or the server could be temporarily offline.
 * **52200-52203**: This error seems to appear when attempting to connect to the server multiple times without properly disconnecting first. Reboot your console and try again.
 * **60000**: Error relating to your user profile. Most likely, you're trying to connect to the custom server using save data that still has your Friend Code from the official server stored in it. On the DS, you should be able to fix this by deleting your NWFC Configuration as described [[here|Home]], on the Wii you either have to delete your save file for the game you're trying to connect with or manually remove friend code information by editing your save file. This may improve in the future.
 * **61020**: Profile Server unreachable. Probably not a problem on your end.
