@@ -24,16 +24,14 @@ Please refrain from using the github report system to request assistance with co
 * Domain Patching Guide - http://mkwii.org/showthread.php?tid=21
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
-### Server Name: Notendo Wi-Fi Connection
-* Status: **ONLINE**
-* Discord: https://discord.gg/Np7SQ44
-* DNS: 13.57.36.253
-* Error Codes: http://notendo.cf/?page=error%20codes
-* Rules: http://notendo.cf/?page=rules
-* Stats: http://notendo.cf/?page=stats
-* Recent Bans: http://notendo.cf/?page=ban%20logs
-* NOTE - The only games enabled on Notendo WFC is Mario Kart Wii, Mario Kart DS and Uno for Wii and DSI
 
+### Server Name: VaronFi
+* Status: **Online** (2/22/2018)
+* Note From Owner:
+*DNS and extra info is comming soon
+Yep, VaronFi will be back online soon. We have recently acquired Notendo's service so that way the community can grow again and not stall. The server is almost finished, and we will support alot of games on our server, join our discord now for more info: https://discord.gg/WnhZNVK
+
+*** 
 **
 ## Inactive servers
 
