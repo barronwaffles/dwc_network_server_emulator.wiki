@@ -34,7 +34,7 @@ Yep, VaronFi will be back online soon. We have recently acquired Notendo's servi
 
 * Note from Server Hoster:
 
-Due to the fact that the owner of Notendo Wi-Fi Connection has possibly committed suicide, I (BeanJr) and Varon from VaronBros Gaming have decided to curate the services of Notendo Wi-Fi Connection. This means that anoyone who logged in with Notendo will still be able to. This also means that the DNS and domain used with the original patcher will still continue to function. In the meantime, I'll be looking at acquiring another free domain for use with VaronFi. The original Discord server will be "memorialized", and no one would be allowed to post messages. 
+Due to the fact that the owner of Notendo Wi-Fi Connection has possibly committed suicide, I (BeanJr) and Varon from VaronBros Gaming have decided to curate the services of Notendo Wi-Fi Connection. This means that anyone who logged in with Notendo will still be able to. This also means that the DNS and domain used with the original patcher will still continue to function. In the meantime, I'll be looking at acquiring another free domain for use with VaronFi. The original Discord server will be "memorialized", and no one would be allowed to post messages. 
 *** 
 **
 ## Inactive servers
