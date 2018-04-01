@@ -8,7 +8,7 @@ In addition, Wikipedia contains an outdated list of WFC compatible games from di
 
 Please note that any game that require additional game-specific servers will not work or will have missing/limited functionality including but not limited to things such as leaderboards or user-created content. Those are outside of the scope of this server but contributions to include support for those games are more than welcome. Such games will have a note down below.
   
-The following games have been tested with varying results.  
+The following games have been tested with varying results, generally using original/authentic hardware.
 
 Working is defined as matchmaking and friend games being playable.   
   
