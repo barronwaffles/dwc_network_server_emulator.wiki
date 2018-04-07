@@ -27,16 +27,14 @@ Please refrain from using the github report system to request assistance with co
 
 ### Server Name: VaronFi
 * Status: **Online** (2/22/2018)
-* Note From Owner:
-*DNS and extra info is comming soon
+* DNS: 13.57.36.253
+* Supported Games: Mario Kart Wii, Mario Kart DS, Uno (both DS and Wii)
+* Rules: http://varonfi.cf/?page=rules
+* Errors: http://varonfi.cf/?page=error%20codes
+* Bans: http://varonfi.cf/?page=ban%20logs
+* Server Stats: http://varonfi.cf/?page=stats
+***
 
-Yep, VaronFi will be back online soon. We have recently acquired Notendo's service so that way the community can grow again and not stall. The server is almost finished, and we will support alot of games on our server, join our discord now for more info: https://discord.gg/WnhZNVK
-
-* Note from Server Hoster:
-
-Due to the fact that the owner of Notendo Wi-Fi Connection has possibly committed suicide, I (BeanJr) and Varon from VaronBros Gaming have decided to curate the services of Notendo Wi-Fi Connection. This means that anyone who logged in with Notendo will still be able to. This also means that the DNS and domain used with the original patcher will still continue to function. In the meantime, I'll be looking at acquiring another free domain for use with VaronFi. The original Discord server will be "memorialized", and no one would be allowed to post messages. 
-*** 
-**
 ## Inactive servers
 
 ### Server Name: justincenteno99 - Server #1
