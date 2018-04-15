@@ -32,6 +32,7 @@ Please refrain from using the github report system to request assistance with co
 * Errors: http://varonfi.cf/?page=error%20codes
 * Bans: http://varonfi.cf/?page=ban%20logs
 * Server Stats: http://varonfi.cf/?page=stats
+* Discord Server: https://discord.gg/GxyBg
 ***
 
 ## Inactive servers
