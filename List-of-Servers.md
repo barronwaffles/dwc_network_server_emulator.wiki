@@ -24,18 +24,15 @@ Please refrain from using the github report system to request assistance with co
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
 
-### Server Name: VaronFi
-* Status: **Online** (2/22/2018)
-* DNS: 13.57.36.253
-* Supported Games: Mario Kart Wii, Mario Kart DS, Uno (both DS and Wii)
-* Rules: http://varonfi.cf/?page=rules
-* Errors: http://varonfi.cf/?page=error%20codes
-* Bans: http://varonfi.cf/?page=ban%20logs
-* Server Stats: http://varonfi.cf/?page=stats
-* Discord Server: https://discord.gg/GxyBg
-***
-
 ## Inactive servers
+
+### Server Name: VaronFi
+* Status: **Discontinued** (4/20/2018)
+* Notes:
+
+At the request of Varon from VaronBros gaming, VaronFi will be discontinued as of April 20th, 2018. We're sad to see it go, but the server didn't get very many players. After April 20th, logins will no longer work. This means profile data will be useless. We want to thank everyone who took the time to contribute to this fantastic open-source project and testing the various features. Another reason for discontinuing the project is that BeanJr (the one writing this note btw) has been very busy with personal life matters and has not been able to contribute, nor work on the server in any form, short of getting the VaronFi domains working. After April 20th, you are advised to seek an alternate server so that logins will continue to work. Thank you for understanding.
+
+***
 
 ### Server Name: justincenteno99 - Server #1
 * Status: **Offline** (25/10/17)
