@@ -27,10 +27,12 @@ Please refrain from using the github report system to request assistance with co
 ## Inactive servers
 
 ### Server Name: VaronFi
-* Status: **Discontinued** (4/20/2018)
+* Status: **Discontinued** (4/17/2018)
 * Notes:
 
-At the request of Varon from VaronBros gaming, VaronFi will be discontinued as of April 20th, 2018. We're sad to see it go, but the server didn't get very many players. After April 20th, logins will no longer work. This means profile data will be useless. We want to thank everyone who took the time to contribute to this fantastic open-source project and testing the various features. Another reason for discontinuing the project is that BeanJr (the one writing this note btw) has been very busy with personal life matters and has not been able to contribute, nor work on the server in any form, short of getting the VaronFi domains working. After April 20th, you are advised to seek an alternate server so that logins will continue to work. Thank you for understanding.
+At the request of Varon from VaronBros gaming, VaronFi will be discontinued as of April 17th, 2018. We're sad to see it go, but the server didn't get very many players. After April 20th, logins will no longer work. This means profile data will be useless. We want to thank everyone who took the time to contribute to this fantastic open-source project and testing the various features. Another reason for discontinuing the project is that BeanJr (the one writing this note btw) has been very busy with personal life matters and has not been able to contribute, nor work on the server in any form, short of getting the VaronFi domains working. After April 17th, you are advised to seek an alternate server so that logins will continue to work. Thank you for understanding.
+
+* UPDATE: The original termination date was set for the 20th. However, due to the fact that we were getting charged by AWS, we decided to terminate the server immediately. Effective today, VaronFi/Notendo WFC no longer exists.
 
 ***
 
