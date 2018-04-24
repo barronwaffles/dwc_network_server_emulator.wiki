@@ -8,7 +8,7 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 104.131.93.87
 * Stats: http://104.131.93.87:9001/
 * Rules: None
-* Unofficial Discord Server: 
+* Unofficial Discord Server: https://discord.gg/ruxvSyW
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 *** 
 ### Server Name: WFZwei
