@@ -24,6 +24,11 @@ Please refrain from using the github report system to request assistance with co
 * Domain Patching Guide - http://mkwii.org/showthread.php?tid=21
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
+### Server Name: CoWFC (demo server)
+* Status: **ONLINE**
+* DNS: 107.150.4.204
+* NOTE: This server is a demo for the [CoWFC Project](https://github.com/kyle95wm/CoWFC) and is open for public use. In addition, you may [log in to the admin page](http://107.150.4.204/?page=admin&section=dashboard) using the username and password of "admin"
+***
 
 ## Inactive servers
 
