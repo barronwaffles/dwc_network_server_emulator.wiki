@@ -1,31 +1,12 @@
 # Using the automated installer script
-# NOTE: THIS GUIDE IS WRITTEN TO SUPPORT UBUNTU 14.04. PLEASE USE WITH OTHER OS's AT YOUR OWN RISK!
 
-## NOTE 2: I have also added a tutorial on building your own CoWFC server. More info on this later.
+**PLEASE NOTE: There is an older script that installs the central repository. However, the authour of this article has decided to deprecate this script, in favour of the CoWFC installer. While it may run older code than the central repository, it contains more administrative and security features than the central repository. Please do not attempt to run the DWC Network Server Emulator alongside the CoWFC fork, as these are two completely separate code-bases, and WILL cause unexpected behaviours. If you do wish to continue to use this outdated script, you may download and run it with the following command:**
 
-# Setting up polaris-'s DWC server
-
-Grab a copy of the installer script:
-
-    wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh
-
-Flag the script as executable:
-
-    chmod +x install.sh
-
-And run the script:
-
-    sudo ./install.sh
-
-Note: The script needs to run as root, as it can install the various software necessary to run the server. It must also be run in your pwd (present working directory) otherwise the script will not let you run it. Your OS must support apt as a package manager for the script to run as well.
-
-Note: Once you reboot after the final steps of installation, that's it! You don't need to start anything. The server will start on every boot.
-
-NOTE 2: The script is being maintained by me (kyle95wm) so please go to the dwc_network_installer repo and post any issues you may have or suggestions for new enhancements to the script.
+`wget https://raw.githubusercontent.com/kyle95wm/dwc_network_installer/master/install.sh && sudo ./install.sh`
 
 # Setting up the CoWFC fork
 
-The CoWFC fork runs slightly older code than the central repository. There are plans in the distant future to update the CoWFC system to a later version which will be PEP8 compliant.
+The CoWFC fork runs slightly older code than the central repository.
 
 What sets this fork apart from the others is, there is a real admin interface with an HTML5 template, as well as an actual website. There will be no manual install instructions here. However, you can build your instance by running the following command:
 
