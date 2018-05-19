@@ -12,10 +12,10 @@ What sets this fork apart from the others is, there is a real admin interface wi
 
 `mkdir /var/www ; cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
 
-** The script must run as root. If for whatever reason you forget to do this, there are safeguards put in place to ensure that the script runs as root no matter what.
+** The script must run as root. If for whatever reason you forget to do this, there are safeguards put in place to ensure that the script runs as root no matter what.**
 
 ** Please note, the script for CoWFC MUST be run on Ubuntu 14.04 or 16.04 for this to work.
-Your server will update the list of packages. You will be prompted to press enter, at the part where you add the PHP 7.1 repository.
+Your server will update the list of packages. You will be prompted to press enter, at the part where you add the PHP 7.1 repository.**
 
 You will notice your server reboots shortly after this. Wait for your server to come back up, and then run the following command:
 `cd /var/www && ./cowfc.sh`
