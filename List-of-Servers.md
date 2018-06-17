@@ -22,6 +22,7 @@ Please refrain from using the github report system to request assistance with co
 * DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
 * FAQ, Rules, Info, etc: http://mkwii.org/showthread.php?tid=22
 * Domain Patching Guide - http://mkwii.org/showthread.php?tid=21
+* Discord Server - https://discord.gg/jCj2kaU
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
 ### Server Name: CoWFC (demo server)
