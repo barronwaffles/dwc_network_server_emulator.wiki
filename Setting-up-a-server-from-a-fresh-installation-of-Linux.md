@@ -8,21 +8,33 @@
 
 The CoWFC fork runs slightly older code than the central repository.
 
-What sets this fork apart from the others is, there is a real admin interface with an HTML5 template, as well as an actual website. There will be no manual install instructions here. However, you can build your instance by running the following command:
+What sets this fork apart from the others is, there is a real admin interface with an HTML5 template, as well as an actual website. There will be no manual install instructions here. However, you can build your instance by running the following commands:
 
-`mkdir /var/www ; cd /var/www && wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh && chmod +x cowfc.sh && ./cowfc.sh`
+```
+sudo su
+mkdir /var/www
+cd /var/www
+wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh
+chmod +x cowfc.sh
+bash ./cowfc.sh
+```
 
-**The script must run as root. If for whatever reason you forget to do this, there are safeguards put in place to ensure that the script runs as root no matter what.**
+**The script must run as root.** If for whatever reason you forget to do this, there are safeguards put in place to ensure that the script runs as root no matter what.
 
-**Please note, the script for CoWFC MUST be run on Ubuntu 14.04 or 16.04 for this to work.
-Your server will update the list of packages. You will be prompted to press enter, at the part where you add the PHP 7.1 repository.**
+**Please note that the script for CoWFC MUST be run on Ubuntu 14.04 or 16.04 for this to work.
+Your server will update the list of packages. You will be prompted to press enter when the script adds the PHP 7.1 software repository.**
 
-You will notice your server reboots shortly after this. Wait for your server to come back up, and then run the following command:
-`cd /var/www && ./cowfc.sh`
+You will notice your server reboots shortly after this. Wait for your server to come back up, and then run the following commands:
+```
+cd /var/www
+sudo bash ./cowfc.sh
+```
 
 The install will continue. Follow all instructions. Your server will reboot again after this.
 
 When the server comes back up, run the following command:
-`chmod 777 /var/www/dwc_network_server_emulator -R`
+```
+sudo chmod -R 777 /var/www/dwc_network_server_emulator
+```
 
-You are done!
+If it returns no output, you are done!
