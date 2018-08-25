@@ -17,6 +17,14 @@ Please refrain from using the github report system to request assistance with co
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 ***
+
+### Server Name: VaronFi 
+* Status: **Online**
+* DNS: 
+* Stats: 
+* Rules: Comming soon
+* Discord: https://discord.gg/YshT32h
+*** 
 ### Server Name: MKWii.org
 * Status: **ONLINE**
 * DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
