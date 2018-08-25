@@ -20,9 +20,9 @@ Please refrain from using the github report system to request assistance with co
 
 ### Server Name: VaronFi 
 * Status: **Online**
-* DNS: 
-* Stats: 
-* Rules: Comming soon
+* DNS: Comming soon
+* Stats: https://varonfi.tk
+* Rules: Hacking is strictly prohibited
 * Discord: https://discord.gg/YshT32h
 *** 
 ### Server Name: MKWii.org
