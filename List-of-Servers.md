@@ -17,14 +17,6 @@ Please refrain from using the github report system to request assistance with co
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 ***
-
-### Server Name: VaronFi 
-* Status: **Online**
-* DNS: Comming soon
-* Stats: https://varonfi.tk
-* Rules: Hacking is strictly prohibited
-* Discord: https://discord.gg/YshT32h
-*** 
 ### Server Name: MKWii.org
 * Status: **ONLINE**
 * DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
@@ -39,3 +31,10 @@ Please refrain from using the github report system to request assistance with co
 * Available Page Links: [Home](http://107.150.4.204/) [Recent Bans](http://107.150.4.204/?page=ban%20logs) [Error Codes](http://107.150.4.204/?page=error%20codes)
 * NOTE: This server is a demo for the [CoWFC Project](https://github.com/kyle95wm/CoWFC) and is open for public use. In addition, you may [log in to the admin page](http://107.150.4.204/?page=admin&section=dashboard) using the username and password of "admin"
 ***
+### Server Name: VaronFi 
+* Status: **Online**
+* DNS: Comming soon
+* Stats: https://varonfi.tk
+* Rules: Hacking is strictly prohibited
+* Discord: https://discord.gg/YshT32h
+*** 
