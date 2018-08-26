@@ -33,7 +33,7 @@ Please refrain from using the github report system to request assistance with co
 ***
 ### Server Name: VaronFi 
 * Status: **Online**
-* DNS: Comming soon
+* DNS: 24.218.177.103
 * Stats: https://varonfi.tk
 * Rules: Hacking is strictly prohibited
 * Discord: https://discord.gg/YshT32h
