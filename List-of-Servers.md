@@ -35,6 +35,6 @@ Please refrain from using the github report system to request assistance with co
 * Status: **Online**
 * DNS: 24.218.177.103
 * Stats: https://varonfi.tk
-* Rules: Hacking is strictly prohibited
+* Rules: For the Win Hacking is strictly prohibited
 * Discord: https://discord.gg/YshT32h
 *** 
