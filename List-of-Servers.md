@@ -31,10 +31,3 @@ Please refrain from using the github report system to request assistance with co
 * Available Page Links: [Home](http://107.150.4.204/) [Recent Bans](http://107.150.4.204/?page=ban%20logs) [Error Codes](http://107.150.4.204/?page=error%20codes)
 * NOTE: This server is a demo for the [CoWFC Project](https://github.com/kyle95wm/CoWFC) and is open for public use. In addition, you may [log in to the admin page](http://107.150.4.204/?page=admin&section=dashboard) using the username and password of "admin"
 ***
-### Server Name: VaronFi 
-* Status: **Online**
-* DNS: 24.218.177.103
-* Stats: https://varonfi.tk
-* Rules: For the Win Hacking is strictly prohibited
-* Discord: https://discord.gg/YshT32h
-*** 
