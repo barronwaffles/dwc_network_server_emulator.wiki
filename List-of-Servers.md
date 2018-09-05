@@ -17,8 +17,8 @@ Please refrain from using the github report system to request assistance with co
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 ***
-### Server Name: MKWii.org
-* Status: **ONLINE**
+### Server Name: (Undergoing a complete makeover) MKWii.org
+* Status: **Temporarily Offline until Further Notice**
 * DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
 * FAQ, Rules, Info, etc: http://mkwii.org/showthread.php?tid=22
 * Domain Patching Guide - http://mkwii.org/showthread.php?tid=21
