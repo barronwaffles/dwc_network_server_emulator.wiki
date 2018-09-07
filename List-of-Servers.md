@@ -19,7 +19,7 @@ Please refrain from using the github report system to request assistance with co
 ***
 ### Server Name: NintendoWiFi.org (formerly MKWii.org)
 * Status: **ONLINE**
-* How to Access the Server - Simply use a normal clean ISO/WBFS, and run this cheat code located here - https://mkwii.org/showthread.php?tid=883 Please note that this code won't work with Disc Loader HBC Apps (such as Gecko, WiiLauncher, etc). Use any preferred USB Loader.
+* How to Access the Server - Simply use a normal clean ISO/WBFS, and run this cheat code located here - http://mkwii.org/showthread.php?tid=883 Please note that this code won't work with Disc Loader HBC Apps (such as Gecko, WiiLauncher, etc). Use any preferred USB Loader.
 * FAQ, Rules, Info, etc: http://mkwii.org/showthread.php?tid=22
 * Stats (How Many Online) - http://nintendowifi.org:9001/
 * Discord Server - https://discord.gg/uxmApth
