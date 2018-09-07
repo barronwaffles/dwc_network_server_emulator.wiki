@@ -17,11 +17,10 @@ Please refrain from using the github report system to request assistance with co
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 ***
-### Server Name: (Undergoing some changes) MKWii.org
-* Status: **Temporarily Offline until Further Notice**
-* DNS: Must patch the game (ISO/WBFS) using WIT Tools for domain mkwii.org
+### Server Name: NintendoWiFi.org (formerly MKWii.org)
+* Status: **ONLINE**
+* How to Access the Server - Simply use a normal clean ISO/WBFS, and run this cheat code located here - https://mkwii.org/showthread.php?tid=883 Please note that this code won't work with Disc Loader HBC Apps (such as Gecko, WiiLauncher, etc). Use any preferred USB Loader.
 * FAQ, Rules, Info, etc: http://mkwii.org/showthread.php?tid=22
-* Domain Patching Guide - http://mkwii.org/showthread.php?tid=21
 * Discord Server - https://discord.gg/uxmApth
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
