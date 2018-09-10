@@ -26,7 +26,7 @@ Please refrain from using the github report system to request assistance with co
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
 ### Server Name: BenFi
-* Status: **Offline**
+* Status: **Online**
 * DNS: 24.218.177.103
 * Stats: coming soon™
 * Rules: https://benfi.ml/?page=rules
