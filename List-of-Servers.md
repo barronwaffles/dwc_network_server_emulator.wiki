@@ -25,6 +25,14 @@ Please refrain from using the github report system to request assistance with co
 * Discord Server - https://discord.gg/uxmApth
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
+### Server Name: BenFi
+* Status: **Online**
+* DNS: 24.218.177.103
+* Stats: coming soon™
+* Rules: https://benfi.ml/?page=rules
+* Discord: https://discord.gg/Am65NzF
+* Console activation required, join our Discord to activate your console.
+*** 
 ### Server Name: CoWFC (demo server)
 * Status: **ONLINE**
 * DNS: 107.150.4.204
