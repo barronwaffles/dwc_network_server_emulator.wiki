@@ -25,6 +25,16 @@ Please refrain from using the github report system to request assistance with co
 * Discord Server - https://discord.gg/uxmApth
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
 ***
+
+### Server Name: VaronFi
+* Status: **Online**
+* DNS:  64.52.85.221
+* Website
+* Stats: Mario Kart Wii and SSBB and MKDS support is now added. We will soon add a feature where you can use a physical DS to connect to our servers without having to use brainslug or do additional patching
+* Rules: To be determined
+* Discord: https://discord.gg/2r4haU2
+
+*** 
 ### Server Name: BenFi
 * Status: **Online**
 * DNS: 24.218.177.103
