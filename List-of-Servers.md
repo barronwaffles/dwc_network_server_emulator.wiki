@@ -16,6 +16,7 @@ Please refrain from using the github report system to request assistance with co
 * DNS: 172.104.88.237
 * Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
+* Notes : Supports unpatched DS titles / original cartridges via [nds-constraint](https://github.com/KaeruTeam/nds-constraint)
 ***
 ### Server Name: NintendoWiFi.org (formerly MKWii.org)
 * Status: **ONLINE**
