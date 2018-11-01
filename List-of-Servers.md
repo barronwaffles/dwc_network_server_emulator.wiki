@@ -20,6 +20,7 @@ Please refrain from using the github report system to request assistance with co
 ***
 ### Server Name: NintendoWiFi.org (formerly MKWii.org)
 * Status: **ONLINE**
+* Special Note: This server is designed for use with Mario Kart Wii. DS Games do not work. Other Wii games (the confirmed working ones) should still be able to connect.
 * How to Access the Server - Simply use a normal clean ISO/WBFS with any USB Loader app, and run this cheat code located here - http://mkwii.org/showthread.php?tid=883 Please note that this code will NOT work with the Wii Launcher HBC app for Discs. Classic Gecko HBC App DOES work. Riivo is untested. 
 * FAQ, Rules, Info, etc: http://mkwii.org/showthread.php?tid=22
 * Stats (How Many Online) - http://nintendowifi.org:9001/
