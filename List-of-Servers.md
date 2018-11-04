@@ -33,11 +33,11 @@ Please refrain from using the github report system to request assistance with co
 * Status: **Online**
 * DNS:  64.52.85.221
 * Website
-* Stats: Mario Kart Wii and SSBB and MKDS support is now added. We will soon add a feature where you can use a physical DS to connect to our servers without having to use brainslug or do additional patching
-* Rules: To be determined
-* Discord: https://discord.gg/2r4haU2
-
-*** 
+* Stats: Mario Kart Wii and SSBB and MKDS support is now added. We will soon add a feature where you can use a physical DS to connect to our servers without having to use brainslug or do additional patching.
+*Stats2a: Welcome Lesserratte to the VaronFi team!
+* Rules: Don't hack in WW's. Just hack in private rooms. 
+* Discord: https://discord.gg/PDZmN58
+***
 ### Server Name: BenFi
 * Status: **Online**
 * DNS: 24.218.177.103
