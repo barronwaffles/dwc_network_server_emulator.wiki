@@ -23,6 +23,7 @@
 * **61020**: Profile Server unreachable. Probably not a problem on your end.
 * **61070**: Profile Server unreachable
 * **84020**: QR Server unreachable. Probably not a problem on your end.
+* **85030**: You were suddenly disconnected from your accesspoint. Check if your router is still online and reachable.
 * **86420**: A direct connection was attempted with another player but the connection failed. Possible reasons could be firewall, ports or latency. 
 * **91010**: The server has been shut down or restarted for maintenance. This error can also mean you were kicked from the server 
 * **94020**: To server admins running Nginx: There is a bad config regarding URL redirects. Fix the URL redirects or delete them.
