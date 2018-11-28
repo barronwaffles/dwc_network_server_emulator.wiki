@@ -34,7 +34,7 @@ The install will continue. Follow all instructions. Your server will reboot agai
 
 When the server comes back up, run the following command:
 ```
-sudo chmod -R 777 /var/www/dwc_network_server_emulator
+sudo chmod -R 775 /var/www/dwc_network_server_emulator
 ```
 
 If it returns no output, you are done!
