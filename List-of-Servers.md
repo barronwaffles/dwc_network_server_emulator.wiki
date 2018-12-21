@@ -36,7 +36,7 @@ Please refrain from using the github report system to request assistance with co
 * Stats: Mario Kart Wii and SSBB and MKDS support is now added. We will soon add a feature where you can use a physical DS to connect to our servers without having to use brainslug or do additional patching.
 *Stats2a: Welcome Lesserratte to the VaronFi team!
 * Rules: Don't hack in WW's. Just hack in private rooms. 
-* Discord: https://discord.gg/PDZmN58
+* Discord: https://discord.gg/2RpYRJ
 ***
 ### Server Name: BenFi
 * Status: **Online**
