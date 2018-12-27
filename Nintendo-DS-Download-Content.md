@@ -27,7 +27,7 @@ Download content for the following games is available on the public test server:
 | AD9E | Draglade (USA) |
 | AD9J | Custom Beat Battle - Draglade (Japan) |
 | ADAD | Pokemon - Diamant-Edition (Germany) |
-| ADAE | Pokemon - Diamond Version (USA) |
+| [ADAE](https://pastebin.com/XnhXCU3q) | Pokemon - Diamond Version (USA) |
 | ADAF | Pokemon - Version Diamant (France) |
 | ADAI | Pokemon - Versione Diamante (Italy) |
 | ADAJ | Pocket Monsters - Diamond (Japan) |
@@ -35,7 +35,7 @@ Download content for the following games is available on the public test server:
 | ADAS | Pokemon - Edicion Diamante (Spain) |
 | ALKJ | Bokura no Taiyou - Django & Sabata (Japan) |
 | APAD | Pokemon - Perl-Edition (Germany) |
-| APAE | Pokemon - Pearl Version (Europe) |
+| [APAE](https://pastebin.com/MLBy0zTh) | Pokemon - Pearl Version (Europe) |
 | APAF | Pokemon - Version Perle (France) |
 | APAI | Pokemon - Versione Perla (Italy) |
 | APAJ | Pocket Monsters - Pearl (Japan) |
@@ -102,7 +102,7 @@ Download content for the following games is available on the public test server:
 | CD9J | Custom Beat Battle - Draglade 2 (Japan) |
 | CN2J | Nobunaga no Yabou DS 2 (Japan) |
 | CPUD | Pokemon - Platin-Edition (Germany) |
-| CPUE | Pokemon - Platinum Version (USA) |
+| [CPUE](https://pastebin.com/z3CwgBTV) | Pokemon - Platinum Version (USA) |
 | CPUF | Pokemon - Version Platine (France) |
 | CPUI | Pokemon - Versione Platino (Italy) |
 | CPUJ | Pocket Monsters - Platinum (Japan) |
@@ -116,14 +116,14 @@ Download content for the following games is available on the public test server:
 | CY8J | Yu-Gi-Oh! 5D's - Stardust Accelerator - World Championship 2009 (Japan) (En,Ja,Fr,De,Es,It) |
 | CY8P | Yu-Gi-Oh! 5D's - Stardust Accelerator - World Championship 2009 (Europe) (En,Ja,Fr,De,Es,It) |
 | IPGD | Pokemon - Silberne Edition SoulSilver (Germany) |
-| IPGE | Pokemon - SoulSilver Version (USA) |
+| [IPGE](https://pastebin.com/GeP5TN9c) | Pokemon - SoulSilver Version (USA) |
 | IPGF | Pokemon - Version Argent SoulSilver (France) |
 | IPGI | Pokemon - Versione Argento SoulSilver (Italy) |
 | IPGJ | Pocket Monsters - SoulSilver (Japan) |
 | IPGK | Pocket Monsters - SoulSilver (Korea) |
 | IPGS | Pokemon - Edicion Plata SoulSilver (Spain) |
 | IPKD | Pokemon - Goldene Edition HeartGold (Germany) |
-| IPKE | Pokemon - HeartGold Version (USA) |
+| [IPKE](https://pastebin.com/314NDegu) | Pokemon - HeartGold Version (USA) |
 | IPKF | Pokemon - Version Or HeartGold (France) |
 | IPKI | Pokemon - Versione Oro HeartGold (Italy) |
 | IPKJ | Pocket Monsters - HeartGold (Japan) |
