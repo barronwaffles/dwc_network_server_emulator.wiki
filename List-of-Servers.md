@@ -45,4 +45,13 @@ Please refrain from using the github report system to request assistance with co
 * Rules: https://benfi.ml/?page=rules
 * Discord: https://discord.gg/Am65NzF
 * Console activation required, join our Discord to activate your console.
+***
+
+### Server Name: Twilit WFC
+* Status: **Online**
+* DNS: 35.236.224.91
+* Stats: https://wfc.twilightgamez.net/?page=stats
+* Rules: https://wfc.twilightgamez.net/?page=rules
+* Discord: https://discord.gg/GAgBPeC
+* NoSSL patch REQUIRED.
 *** 
