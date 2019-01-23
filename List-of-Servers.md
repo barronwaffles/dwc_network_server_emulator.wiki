@@ -44,7 +44,6 @@ Please refrain from using the github report system to request assistance with co
 * Stats: (DWC Stats Page) https://stats.benfi.ml/ (CoWFC Stats Page) https://benfi.ml/?page=stats
 * Rules: https://benfi.ml/?page=rules
 * Discord: https://discord.gg/Am65NzF
-* Console activation required, join our Discord to activate your console.
 ***
 
 ### Server Name: Twilit WFC
