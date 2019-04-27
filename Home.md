@@ -3,7 +3,7 @@
 Public test server available at **104.131.93.87**. This server is being actively developed, so it may go down or be restarted at times.
 
 Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii/Wii U, your console must be able to run homebrew.
-
+Note : If you are using WFZwei , you no longer needs to patch the ROM with the WFC Patcher.
 ### Troubleshooting
 If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
 
