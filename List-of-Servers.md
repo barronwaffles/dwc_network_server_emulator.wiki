@@ -19,6 +19,13 @@ Please refrain from using the github report system to request assistance with co
 * Notes : Supports unpatched DS titles / original cartridges via [nds-constraint](https://github.com/KaeruTeam/nds-constraint)
 * **Feature test** : If you have had issues connecting with a player in the past - please run a connection test in the WFC configuration menu and then try again.
 ***
+### Server Name: VaronFi 
+* Status: **ONLINE** Currently in Beta mode
+* DNS: 76.185.8.183
+* Website: https://varonfi.tk
+* Discord: https://discord.gg/5qu4Mr9
+* Information: VaronFi is being rebooted again, and is currently working on broadening support for the server. Patchers will be released eventually, as well as guides. 
+***
 ### Server Name: NintendoWiFi.org (formerly MKWii.org)
 * Status: **ONLINE**
 * Special Note: This server is designed for use with Mario Kart Wii. DS Games do not work. Other Wii games (the confirmed working ones) should still be able to connect.
