@@ -46,7 +46,7 @@ Please refrain from using the github report system to request assistance with co
 
 ### Server Name: Twilit WFC
 * Status: **Online**
-* DNS: 35.236.224.91
+* DNS: 34.66.49.81
 * Stats: https://wfc.twilightgamez.net/?page=stats
 * Rules: https://wfc.twilightgamez.net/?page=rules
 * Discord: https://discord.gg/GAgBPeC
