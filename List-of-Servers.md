@@ -3,22 +3,14 @@ Please refrain from using the github report system to request assistance with co
 
 **Note**: Each of these servers will likely require a different WFC profile to connect (error code 60000) - for Wii users this often means a new save file per game, for DS users you can erase the WFC configuration as show in [[step 4|Home#nintendo-dsdsi3ds2ds-configuration]] of the setup guide.
 ***
-### Server Name: AltWFC (official)
+### Server Name: AltWFC / WFZwei
 * Status: **Temporarily Offline**
-* DNS: 104.131.93.87
-* Stats: http://104.131.93.87:9001/
-* Rules: None
+* DNS: 172.104.88.237 (alternative - 104.131.93.87)
+* Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 * Discord: https://discord.gg/9vbEZkx
-*** 
-### Server Name: WFZwei
-* Status: **Temporarily Offline**
-* DNS: 172.104.88.237
-* Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
-* Contact: waffles @ [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 * Notes : Supports unpatched DS titles / original cartridges via [nds-constraint](https://github.com/KaeruTeam/nds-constraint)
-* **Feature test** : If you have had issues connecting with a player in the past - please run a connection test in the WFC configuration menu and then try again.
-***
+*** 
 ### Server Name: NintendoWiFi.org (aka MKWii.com)
 * Status: **ONLINE**
 * Special Note: This server is designed for use with Mario Kart Wii. DS Games do not work. Other Wii games (the confirmed working ones) should still be able to connect.
