@@ -19,11 +19,11 @@ Please refrain from using the github report system to request assistance with co
 * Notes : Supports unpatched DS titles / original cartridges via [nds-constraint](https://github.com/KaeruTeam/nds-constraint)
 * **Feature test** : If you have had issues connecting with a player in the past - please run a connection test in the WFC configuration menu and then try again.
 ***
-### Server Name: NintendoWiFi.org (formerly MKWii.org)
+### Server Name: NintendoWiFi.org (aka MKWii.com)
 * Status: **ONLINE**
 * Special Note: This server is designed for use with Mario Kart Wii. DS Games do not work. Other Wii games (the confirmed working ones) should still be able to connect.
-* How to Access the Server - Simply use a normal clean ISO/WBFS with any USB Loader app, and run this cheat code located here - http://mkwii.org/showthread.php?tid=883 Please note that this code will NOT work with the Wii Launcher HBC app for Discs. Classic Gecko HBC App DOES work. Riivo is untested. 
-* FAQ, Rules, Info, etc: http://mkwii.org/showthread.php?tid=22
+* How to Access the Server - Simply use a normal clean ISO/WBFS with any USB Loader app, and run this cheat code located here - http://mkwii.com/showthread.php?tid=883 Please note that this code will NOT work with the Wii Launcher HBC app for Discs. Classic Gecko HBC App DOES work. Riivo is untested. 
+* FAQ, Rules, Info, etc: http://mkwii.com/showthread.php?tid=22
 * Stats (How Many Online) - http://nintendowifi.org:9001/
 * Discord Server - https://discord.gg/uxmApth
 * NOTE: The MKW Server runs on Nginx (custom tuning) instead of Apache. The server also runs on Debian instead of Ubuntu.
