@@ -1,6 +1,6 @@
 **Other languages:** [[Bahasa Indonesia|Home (Bahasa Indonesia)]], [[Deutsch|Home (German)]], [[Polski|Home (Polish)]], [[Português do Brasil|Home (Brazilian Portuguese)]], [[Русский|Home (Русский)]], [[中文|Home (中文)]]
 
-## Public test server available at **172.104.88.237**
+## Public server available at **172.104.88.237**
 
 ### Troubleshooting
 If you have an issue connecting to the server and receive an error code, check the [[Troubleshooting]] page to see what they mean.
