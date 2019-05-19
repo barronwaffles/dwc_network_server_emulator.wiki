@@ -1,12 +1,12 @@
 ## Active Server List
 Please refrain from using the github report system to request assistance with connecting to these servers - use the guide or ask on a community forum.
 
-**Note**: Each of these servers will likely require a different WFC profile to connect (error code 60000) - for Wii users this often means a new save file per game, for DS users you can erase the WFC configuration as show in [[step 4|Home#nintendo-dsdsi3ds2ds-configuration]] of the setup guide.
+**Note**: Each of these servers will likely require a different WFC profile to connect (error code 60000) - for Wii users this often means a new save file per game, for DS users you can erase the WFC configuration as show in [[step 3|Home#nintendo-dsdsi3ds2ds-configuration]] of the setup guide.
 ***
 ### Server Name: AltWFC / WFZwei
 * Status: **Online**
 * DNS: 172.104.88.237 (alternative - 104.131.93.87)
-* Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html)
+* Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html) **Temporarily unavailable**
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 * Discord: https://discord.gg/9vbEZkx
 * Notes : Supports unpatched DS titles / original cartridges via [nds-constraint](https://github.com/KaeruTeam/nds-constraint)
