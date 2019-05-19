@@ -1,25 +1,26 @@
 **Other languages:** [[Bahasa Indonesia|Home (Bahasa Indonesia)]], [[Deutsch|Home (German)]], [[Polski|Home (Polish)]], [[Português do Brasil|Home (Brazilian Portuguese)]], [[Русский|Home (Русский)]], [[中文|Home (中文)]]
 
-Public test server available at **104.131.93.87**. This server is being actively developed, so it may go down or be restarted at times.
+## Public test server available at **172.104.88.237**
 
-Be sure to delete your WFC profile or save file before connecting to the server or else it will give you an error when you connect. For DS, an Action Replay DS(i), flashcard or emulator is required. For Wii/Wii U, your console must be able to run homebrew.
-
-Note : If you are using WFZwei , you no longer need to patch the ROM with the WFC Patcher.
 ### Troubleshooting
-If you have any issues connecting to the server and get an error code, take a look at the [[Troubleshooting]] page to see what they mean.
+If you have an issue connecting to the server and receive an error code, check the [[Troubleshooting]] page to see what they mean.
 
 ***
 
 # Nintendo DS/DSi/3DS/2DS Configuration
-1. Make sure you are using the right Action Replay DS(i) code ([see below](#action-replay-dsi)) or you have patched your ROM with the WfcPatcher ([see below](#rom-patcher)).
-2. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.
-3. Choose "Options".
-4. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.
-5. Set up a new wireless access point connection.
-6. Set "Auto-obtain DNS" to "No" and insert any of the DNS addresses from [[the server list page|List-of-Servers]] into both "Primary DNS" and "Secondary DNS". Leave "Auto-obtain IP" on "Yes". (See picture 2.)
-7. Save your settings and exit the menu.
+1. Go to Nintendo Wi-Fi Connection Setup. Do not use the System Settings but start up an online-enabled game.
+2. Choose "Options".
+3. Choose "Erase Nintendo WFC Configuration". (See picture 1.) This will allow you to make a new Friend Code on the new server for all games. This only has to be done once per console, not per game.
+4. Set up a new wireless access point connection.
+5. Set "Auto-obtain DNS" to "No" and insert **172.104.88.237** into both "Primary DNS" and "Secondary DNS". Leave "Auto-obtain IP" on "Yes". (See picture 2.)
+6. Save your settings and exit the menu.
 
 ![Picture 1](http://i.imgur.com/DurhBxs.png) ![Picture 2](http://i.imgur.com/x7dfPVw.png)
+
+***
+## Nintendo DS SSL Patching
+
+The information below is only pertinent when using a server that hasn't configured the [nds-constraint](https://github.com/KaeruTeam/nds-constraint) exploit.
 
 #### Action Replay DS(i)
 Action Replay DS(i) codes are the most 'legal' method to bypass server verification. These will allow retail cards to connect to the new server. You will need an Action Replay DS(i) or flashcard to use these. For now, you will also need the ROM of the game you want to use. Note that some games are incompatible and require a different patching method to be used.
@@ -48,13 +49,13 @@ Note: this is for 3DS users who have custom firmware and have the ability to ins
 ***
 
 # Nintendo Wii/Wii U Configuration
-**NOTE:** You must have a homebrew-capable Wii/Wii U to use the custom server; i.e., the Homebrew Channel must be installed (note that this voids your warranty). You must also delete any previous saves you have in a game. Ways around this might be possible in the future, so please make a full backup of your save data before deleting it if possible.
+**NOTE:** You must have a homebrew-capable Wii/Wii U to use the custom server; i.e., the Homebrew Channel must be installed (note that this voids your warranty). You must also delete any previous saves you have in a game. Methods around this may be possible in the future, so please make a full backup of your save data before deleting it if possible.
 
 ### General configuration
 Regardless of the method chosen to boot your games the following steps are required for connection:
 1. Go to the Wii/Wii U Internet settings and choose the connection you're using.
 2. Set "Auto-obtain DNS" to "No".
-3. Insert any of the DNS addresses from [[the server list page|List-of-Servers]] into "Primary DNS" and "Secondary DNS".
+3. Insert **172.104.88.237** into "Primary DNS" and "Secondary DNS".
 4. Save Settings and perform a connection test. It should succeed. On the Wii U, you can choose "End" to skip the connection test.
 
 ### Playing via Disc
