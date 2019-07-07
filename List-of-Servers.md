@@ -6,7 +6,7 @@ Please refrain from using the github report system to request assistance with co
 ### Server Name: AltWFC / WFZwei
 * Status: **Online**
 * DNS: 172.104.88.237 (alternative - 104.131.93.87)
-* Active sessions: [zwei.moe/stats](http://zwei.moe/stats.html) **Temporarily unavailable**
+* Active sessions: [zwei.moe:9001](http://zwei.moe:9001)
 * Contact: [#altwfc](https://qchat.rizon.net/?channels=altwfc) on rizon
 * Discord: https://discord.gg/9vbEZkx
 * Notes : Supports unpatched DS titles / original cartridges via [nds-constraint](https://github.com/KaeruTeam/nds-constraint)
