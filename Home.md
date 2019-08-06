@@ -2,6 +2,8 @@
 
 ## Public server available at **172.104.88.237**
 
+Questions or comments? Looking for other players? Feel free to join us via IRC ([#altwfc](https://qchat.rizon.net/?channels=altwfc) on Rizon) or [Discord](https://discord.gg/9vbEZkx).
+
 ### Troubleshooting
 If you have an issue connecting to the server and receive an error code, check the [[Troubleshooting]] page to see what they mean.
 
@@ -70,5 +72,3 @@ Install [brainslug](http://save-nintendo-wifi.com/brainslug.zip) to your SD card
 Alternatively you can use the following Ocarina code (thanks to FIX94 on GBAtemp for making this code): [Ocarina Code](http://save-nintendo-wifi.com/wii-nossl-ocarina.txt) | [Source](http://save-nintendo-wifi.com/wii-nossl-ocarina.7z)
 
 ***
-
-If you have questions or can't get a game working, you can join us in [#altwfc on Rizon](https://qchat.rizon.net/?channels=altwfc).
