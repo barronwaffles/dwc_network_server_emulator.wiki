@@ -2,7 +2,7 @@
 
 ## Public server available at **172.104.88.237**
 
-Questions or comments? Looking for other players? Feel free to join us via IRC ([#altwfc](https://qchat.rizon.net/?channels=altwfc) on Rizon) or [Discord](https://discord.gg/9vbEZkx).
+Questions or comments? Looking for other players? Feel free to join us via IRC ([#altwfc](https://qchat.rizon.net/?channels=altwfc) on Rizon) or [Discord](https://discord.gg/rdQAaHGXJs).
 
 ### Troubleshooting
 If you have an issue connecting to the server and receive an error code, check the [[Troubleshooting]] page to see what they mean.
